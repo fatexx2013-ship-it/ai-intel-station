@@ -25,6 +25,16 @@ const GH_HEADERS = { ...UA, ...(GH_TOKEN ? { Authorization: `Bearer ${GH_TOKEN}`
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 const todayCN = () => new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
 
+// ---------- 兜底：从仓库页 HTML 抓星数（token 失效 / API 限流时使用，不占 API 配额）----------
+async function scrapeStars(repo) {
+  try {
+    const r = await fetchWithRetry(`https://github.com/${repo}`, { headers: UA }, 2);
+    const html = await r.text();
+    const m = html.match(/stargazerCount"\s*:\s*(\d+)/);
+    return m ? Number(m[1]) : null;
+  } catch { return null; }
+}
+
 async function fetchWithRetry(url, opts = {}, tries = 3) {
   let lastErr;
   for (let i = 0; i < tries; i++) {
@@ -97,11 +107,17 @@ async function fetchTrending() {
   // 逐个补总星数（认证后 5000 次/小时，未认证 60 次/小时，10 个仓库都在限额内）
   let fetched = 0;
   for (const it of list) {
+    let got = false;
     try {
       const rr = await fetchWithRetry(`https://api.github.com/repos/${it.repo}`, { headers: GH_HEADERS }, 2);
       const j = await rr.json();
-      if (typeof j.stargazers_count === 'number') { it.stars = j.stargazers_count; fetched++; }
-    } catch { /* 单个失败不影响整体 */ }
+      if (typeof j.stargazers_count === 'number') { it.stars = j.stargazers_count; got = true; }
+    } catch { /* 单个失败不影响整体，回退到网页抓取 */ }
+    if (!got) {
+      const s = await scrapeStars(it.repo);
+      if (s != null) { it.stars = s; got = true; }
+    }
+    if (got) fetched++;
     await sleep(350);
   }
   console.log(`[trending] ${list.length} 个项目，成功补星数 ${fetched} 个`);
@@ -215,14 +231,27 @@ const SKILL_REPOS = [
 async function refreshRepoList(repos, fallback) {
   const out = [];
   for (const repo of repos) {
+    const old = fallback.find(x => x.repo === repo);
+    let stars = null;
+    let lang = (old && old.lang) || '—';
+    let desc = (old && old.desc) || '';
     try {
       const r = await fetchWithRetry(`https://api.github.com/repos/${repo}`, { headers: GH_HEADERS }, 2);
       const j = await r.json();
-      const old = fallback.find(x => x.repo === repo);
-      let desc = j.description || (old ? old.desc : '');
+      if (typeof j.stargazers_count === 'number') stars = j.stargazers_count;
+      if (j.language) lang = j.language;
+      if (j.description) desc = j.description;
+    } catch (e) { console.error(`[repos] ${repo} API 失败: ${e.message}，回退网页抓星`); }
+    if (stars == null) {
+      const s = await scrapeStars(repo);
+      if (s != null) stars = s;
+    }
+    if (stars != null) {
       desc = await translate(String(desc || '暂无项目简介。').slice(0, 250));
-      out.push({ repo, stars: j.stargazers_count, lang: j.language || '—', desc });
-    } catch (e) { console.error(`[repos] ${repo} 失败: ${e.message}`); }
+      out.push({ repo, stars, lang, desc });
+    } else {
+      console.error(`[repos] ${repo} 星数抓取失败，保留旧数据`);
+    }
     await sleep(350);
   }
   return out;
