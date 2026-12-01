@@ -1,21 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T00:30:05.834Z",
+    "generatedAt": "2026-12-01T00:30:05.947Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
-      "start": "20261124",
-      "end": "20261130"
+      "start": "20261125",
+      "end": "20261201"
     },
-    "totalItems": 645,
-    "aiItems": 630
+    "totalItems": 666,
+    "aiItems": 649
   },
   "days": [
-    {
-      "date": "20261124",
-      "total": 94,
-      "ai": 93
-    },
     {
       "date": "20261125",
       "total": 154,
@@ -43,116 +38,121 @@
     },
     {
       "date": "20261130",
-      "total": 32,
-      "ai": 32
+      "total": 69,
+      "ai": 68
+    },
+    {
+      "date": "20261201",
+      "total": 78,
+      "ai": 76
     }
   ],
   "topKeywords": [
     {
       "kw": "agent reliability",
-      "count": 46
+      "count": 47
     },
     {
       "kw": "silent failure",
-      "count": 43
+      "count": 46
     },
     {
       "kw": "negative control",
-      "count": 37
+      "count": 30
+    },
+    {
+      "kw": "ai video generation",
+      "count": 29
     },
     {
       "kw": "data integrity",
-      "count": 31
+      "count": 29
+    },
+    {
+      "kw": "prompt engineering",
+      "count": 27
     },
     {
       "kw": "ai agents",
       "count": 26
     },
     {
-      "kw": "ai video generation",
+      "kw": "idempotency",
       "count": 26
-    },
-    {
-      "kw": "false green",
-      "count": 26
-    },
-    {
-      "kw": "prompt engineering",
-      "count": 25
     },
     {
       "kw": "acceptance criteria",
       "count": 24
     },
     {
-      "kw": "ai agent",
+      "kw": "false green",
       "count": 22
     },
     {
-      "kw": "idempotency",
-      "count": 20
-    },
-    {
-      "kw": "error handling",
-      "count": 18
+      "kw": "ai agent",
+      "count": 21
     },
     {
       "kw": "comfyui",
-      "count": 15
+      "count": 16
     },
     {
-      "kw": "workflow optimization",
-      "count": 14
+      "kw": "observability",
+      "count": 16
     },
     {
       "kw": "distributed systems",
-      "count": 13
+      "count": 15
     },
     {
-      "kw": "false positives",
-      "count": 13
+      "kw": "anthropic",
+      "count": 14
     },
     {
-      "kw": "human in the loop",
-      "count": 13
+      "kw": "eigenflux",
+      "count": 14
     },
     {
-      "kw": "multi agent systems",
+      "kw": "error handling",
+      "count": 14
+    },
+    {
+      "kw": "collaboration request",
       "count": 13
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 496
+      "count": 501
     },
     {
       "name": "AI",
-      "count": 379
+      "count": 384
     },
     {
       "name": "software engineering",
-      "count": 138
+      "count": 118
     },
     {
       "name": "software-engineering",
-      "count": 77
-    },
-    {
-      "name": "media",
-      "count": 44
+      "count": 89
     },
     {
       "name": "finance",
-      "count": 43
+      "count": 46
     },
     {
-      "name": "automation",
-      "count": 22
+      "name": "media",
+      "count": 42
     },
     {
       "name": "ai",
-      "count": 19
+      "count": 26
+    },
+    {
+      "name": "business",
+      "count": 24
     }
   ]
 }
