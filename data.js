@@ -1,11 +1,11 @@
-// AI 情报站 — 数据文件（由 scripts/update-data.mjs 自动生成于 2026-12-03）
+// AI 情报站 — 数据文件（由 scripts/update-data.mjs 自动生成于 2026-12-04）
 // news: AI 新闻（中文 RSS：机器之心/量子位/IT之家）
 // models: OpenRouter 最新上架模型（描述已汉化）
 // trending: GitHub 今日热门（含总星数，描述已汉化）
 // agentFrameworks / skills: 固定榜单，自动刷新星数（描述已汉化）
 
 export const meta = {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "note": "所有条目均附真实出处；描述与外文内容已自动汉化。星标数据来自 GitHub API，模型数据来自 OpenRouter 公开接口，新闻来自中文科技媒体 RSS。"
 };
 
@@ -120,13 +120,6 @@ export const seedPosts = [
 export const news = [
   {
     "date": "2026-12-03",
-    "title": "英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍",
-    "desc": "IT之家 12 月 3 日消息，当地时间 12 月 1 日，英特尔 CFO 戴夫 · 津斯纳（Dave Zinsner）出席第 30 届瑞银全球科技与人工智能大会，谈及数据中心 CPU 供应、AI 需求、先进制程、定制芯…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/036/510.htm"
-  },
-  {
-    "date": "2026-12-03",
     "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
     "desc": "异构智能计算联合实验室在浙江杭州正式揭牌",
     "source": "量子位",
@@ -178,10 +171,17 @@ export const news = [
 
 export const models = [
   {
+    "vendor": "MiniMax",
+    "name": "MiniMax M4",
+    "date": "2026-12-03",
+    "desc": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2，上下文 1000k。",
+    "url": "https://openrouter.ai/minimax/minimax-m4"
+  },
+  {
     "vendor": "Recursive",
     "name": "Flint 1.1 (free)",
     "date": "2026-12-03",
-    "desc": "燧石 1，上下文 262k。",
+    "desc": "Flint 1，上下文 262k。",
     "url": "https://openrouter.ai/recursive/flint-v1.1:free"
   },
   {
@@ -195,21 +195,21 @@ export const models = [
     "vendor": "Amazon Ergo",
     "name": "ergo-1.0",
     "date": "2026-12-02",
-    "desc": "Amazon Ergo 是一款开放权重智能体推理模型，专为企业智能体和软件开发工作而打造，上下文 1049k。",
+    "desc": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work，上下文 1049k。",
     "url": "https://openrouter.ai/amazon/ergo-1.0"
   },
   {
     "vendor": "ScaleDown",
     "name": "Toolcall (free)",
     "date": "2026-12-01",
-    "desc": "Toolcall 是 ScaleDown 的约束解码模型 (CDM)，上下文 1000k。",
+    "desc": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown，上下文 1000k。",
     "url": "https://openrouter.ai/scaledown/toolcall:free"
   },
   {
     "vendor": "StepFun",
     "name": "Step 5",
     "date": "2026-11-30",
-    "desc": "Step 5 是 StepFun 最新的旗舰级代理工作模型，基于稀疏的混合专家 (MoE) 架构构建，具有 270 亿个激活参数和 6000 亿个总参数，上下文 1000k。",
+    "desc": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters，上下文 1049k。",
     "url": "https://openrouter.ai/stepfun/step-5"
   },
   {
@@ -237,15 +237,8 @@ export const models = [
     "vendor": "Upstage",
     "name": "Solar Pro 4 Contributor",
     "date": "2026-11-25",
-    "desc": "Solar Pro 4 Contributor 与 Upstage 的 Solar Pro 4 型号相同，以较低的价格提供，但条件是允许 Upstage 使用互动数据来改进产品。，上下文 524k。",
+    "desc": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve ，上下文 524k。",
     "url": "https://openrouter.ai/upstage/solar-pro-4-contributor"
-  },
-  {
-    "vendor": "Xiaomi",
-    "name": "MiMo-V2.6-Flash-MOPD",
-    "date": "2026-11-24",
-    "desc": "MiMo-V2，上下文 1049k。",
-    "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd"
   }
 ];
 
@@ -253,197 +246,197 @@ export const trending = [
   {
     "repo": "elementalsouls/Claude-BugHunter",
     "lang": "Python",
-    "today": 1595,
-    "stars": 33764,
-    "desc": "用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。"
+    "today": 1418,
+    "stars": 34314,
+    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
   },
   {
     "repo": "obra/superpowers",
     "lang": "Shell",
-    "today": 973,
-    "stars": 331815,
-    "desc": "一个行之有效的代理技能框架和软件开发方法。"
+    "today": 906,
+    "stars": 332185,
+    "desc": "An agentic skills framework & software development methodology that works."
   },
   {
     "repo": "HKUDS/CLI-Anything",
     "lang": "Python",
-    "today": 577,
-    "stars": 70242,
-    "desc": "“CLI-Anything：让所有软件都具备原生代理功能” -- CLI-Hub：https://clianything.cc/"
+    "today": 588,
+    "stars": 70464,
+    "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
   },
   {
     "repo": "jingyaogong/minimind",
     "lang": "Python",
-    "today": 557,
-    "stars": 75090,
+    "today": 512,
+    "stars": 75251,
     "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
   },
   {
     "repo": "cursor/plugins",
     "lang": "TypeScript",
-    "today": 232,
-    "stars": 21235,
-    "desc": "Cursor 插件规范和官方插件"
+    "today": 287,
+    "stars": 21349,
+    "desc": "Cursor plugin specification and official plugins"
   },
   {
     "repo": "firecrawl/firecrawl",
     "lang": "TypeScript",
-    "today": 839,
-    "stars": 215813,
-    "desc": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的全方位图书馆Alexandria。"
+    "today": 969,
+    "stars": 216158,
+    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
   },
   {
     "repo": "nginx/nginx",
     "lang": "C",
-    "today": 132,
-    "stars": 34299,
-    "desc": "官方 NGINX 开源代码仓库。"
+    "today": 119,
+    "stars": 34343,
+    "desc": "The official NGINX Open Source repository."
   },
   {
     "repo": "openvinotoolkit/openvino",
     "lang": "C++",
-    "today": 157,
-    "stars": 13663,
-    "desc": "OpenVINO™ 是一款用于优化和部署 AI 推理的开源工具包"
+    "today": 128,
+    "stars": 13728,
+    "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference"
   },
   {
     "repo": "cathrynlavery/diagram-design",
     "lang": "HTML",
-    "today": 809,
-    "stars": 78230,
-    "desc": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。独立的 HTML + SVG。无阴影。无Mermaid杂乱。"
+    "today": 761,
+    "stars": 78510,
+    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
   },
   {
     "repo": "mvanhorn/last30days-skill",
     "lang": "Python",
-    "today": 693,
-    "stars": 79909,
-    "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
+    "today": 687,
+    "stars": 80165,
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
   }
 ];
 
 export const agentFrameworks = [
   {
     "repo": "anomalyco/opencode",
-    "stars": 230788,
+    "stars": 230867,
     "lang": "TypeScript",
-    "desc": "开源编码代理。"
+    "desc": "The open source coding agent."
   },
   {
     "repo": "anthropics/claude-code",
-    "stars": 157958,
+    "stars": 158002,
     "lang": "TypeScript",
-    "desc": "Claude Code 是一款智能编码工具，它驻留在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码以及处理 Git 工作流程来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+    "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
   },
   {
     "repo": "Significant-Gravitas/AutoGPT",
-    "stars": 188255,
+    "stars": 188270,
     "lang": "Python",
-    "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
+    "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access."
   },
   {
     "repo": "openai/codex",
-    "stars": 137203,
+    "stars": 137249,
     "lang": "Rust",
-    "desc": "在终端中运行的轻量级编码代理"
+    "desc": "Lightweight coding agent that runs in your terminal"
   },
   {
     "repo": "google-gemini/gemini-cli",
-    "stars": 109547,
+    "stars": 109562,
     "lang": "TypeScript",
-    "desc": "一款开源人工智能代理，将 Gemini 的强大功能直接带入您的终端。"
+    "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal."
   },
   {
     "repo": "FoundationAgents/MetaGPT",
-    "stars": 71561,
+    "stars": 71567,
     "lang": "Python",
-    "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
+    "desc": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming"
   },
   {
     "repo": "microsoft/autogen",
-    "stars": 61966,
+    "stars": 61970,
     "lang": "Python",
-    "desc": "用于自主人工智能的编程框架"
+    "desc": "A programming framework for agentic AI"
   },
   {
     "repo": "crewAIInc/crewAI",
-    "stars": 61463,
+    "stars": 61480,
     "lang": "Python",
-    "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
+    "desc": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks."
   },
   {
     "repo": "HKUDS/nanobot",
-    "stars": 50518,
+    "stars": 50529,
     "lang": "Python",
-    "desc": "您的轻量级开源个人代理。"
+    "desc": "Your lightweight open-source personal agent."
   },
   {
     "repo": "openai/openai-agents-python",
-    "stars": 31008,
+    "stars": 31018,
     "lang": "Python",
-    "desc": "一个轻量级、功能强大的多智能体工作流框架"
+    "desc": "A lightweight, powerful framework for multi-agent workflows"
   }
 ];
 
 export const skills = [
   {
     "repo": "obra/superpowers",
-    "stars": 331815,
+    "stars": 332186,
     "lang": "Shell",
-    "desc": "一个行之有效的代理技能框架和软件开发方法。"
+    "desc": "An agentic skills framework & software development methodology that works."
   },
   {
     "repo": "mattpocock/skills",
-    "stars": 338216,
+    "stars": 338534,
     "lang": "Shell",
-    "desc": "真正工程师的技能。直接来自我的.agents目录。"
+    "desc": "Skills for Real Engineers. Straight from my .agents directory."
   },
   {
     "repo": "affaan-m/ECC",
-    "stars": 315560,
+    "stars": 315843,
     "lang": "JavaScript",
-    "desc": "代理工具性能优化系统。针对 Claude Code、Codex、Opencode、Cursor 等工具的技能、直觉、记忆、安全性和“研究先行”开发。"
+    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
   },
   {
     "repo": "anthropics/skills",
-    "stars": 203854,
+    "stars": 204003,
     "lang": "Python",
-    "desc": "客服代表技能的公共存储库"
+    "desc": "Public repository for Agent Skills"
   },
   {
     "repo": "Shubhamsaboo/awesome-llm-apps",
-    "stars": 146695,
+    "stars": 146763,
     "lang": "Python",
-    "desc": "100 多个 AI 代理、代理技能和 RAG 应用 - 免费且开源。"
+    "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
   },
   {
     "repo": "addyosmani/agent-skills",
-    "stars": 122289,
+    "stars": 122408,
     "lang": "JavaScript",
-    "desc": "适用于 AI 编码代理的生产级工程技能。"
+    "desc": "Production-grade engineering skills for AI coding agents."
   },
   {
     "repo": "mvanhorn/last30days-skill",
-    "stars": 79909,
+    "stars": 80166,
     "lang": "Python",
-    "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
   },
   {
     "repo": "tt-a1i/archify",
-    "stars": 102766,
+    "stars": 102914,
     "lang": "JavaScript",
-    "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
   },
   {
     "repo": "coreyhaines31/marketingskills",
-    "stars": 64098,
+    "stars": 64197,
     "lang": "JavaScript",
-    "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
+    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
   },
   {
     "repo": "blader/humanizer",
-    "stars": 76475,
+    "stars": 76676,
     "lang": "Python",
-    "desc": "可从文本中去除 AI 生成写作痕迹的客服代表技能"
+    "desc": "Agent skill that removes signs of AI-generated writing from text"
   }
 ];
