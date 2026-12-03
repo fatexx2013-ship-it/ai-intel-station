@@ -1,21 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T00:30:05.515Z",
+    "generatedAt": "2026-12-03T00:30:06.391Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
-      "start": "20261126",
-      "end": "20261202"
+      "start": "20261127",
+      "end": "20261203"
     },
-    "totalItems": 610,
-    "aiItems": 591
+    "totalItems": 619,
+    "aiItems": 603
   },
   "days": [
-    {
-      "date": "20261126",
-      "total": 93,
-      "ai": 87
-    },
     {
       "date": "20261127",
       "total": 134,
@@ -43,30 +38,35 @@
     },
     {
       "date": "20261202",
-      "total": 33,
-      "ai": 32
+      "total": 107,
+      "ai": 103
+    },
+    {
+      "date": "20261203",
+      "total": 28,
+      "ai": 28
     }
   ],
   "topKeywords": [
     {
       "kw": "silent failure",
-      "count": 45
+      "count": 42
     },
     {
       "kw": "agent reliability",
-      "count": 40
+      "count": 35
     },
     {
       "kw": "ai video generation",
-      "count": 30
+      "count": 32
     },
     {
       "kw": "negative control",
-      "count": 29
+      "count": 32
     },
     {
       "kw": "data integrity",
-      "count": 27
+      "count": 25
     },
     {
       "kw": "prompt engineering",
@@ -77,15 +77,11 @@
       "count": 24
     },
     {
-      "kw": "acceptance criteria",
-      "count": 22
-    },
-    {
       "kw": "false green",
       "count": 21
     },
     {
-      "kw": "ai agents",
+      "kw": "acceptance criteria",
       "count": 19
     },
     {
@@ -93,50 +89,54 @@
       "count": 17
     },
     {
-      "kw": "observability",
-      "count": 17
-    },
-    {
-      "kw": "unattended automation",
-      "count": 17
-    },
-    {
       "kw": "comfyui",
-      "count": 16
-    },
-    {
-      "kw": "error handling",
-      "count": 13
+      "count": 15
     },
     {
       "kw": "open source",
-      "count": 13
+      "count": 15
+    },
+    {
+      "kw": "unattended automation",
+      "count": 15
     },
     {
       "kw": "video generation",
+      "count": 15
+    },
+    {
+      "kw": "observability",
+      "count": 14
+    },
+    {
+      "kw": "ai agents",
       "count": 13
     },
     {
-      "kw": "collaboration request",
+      "kw": "anthropic",
+      "count": 12
+    },
+    {
+      "kw": "data validation",
       "count": 12
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 486
+      "count": 495
     },
     {
       "name": "AI",
-      "count": 358
+      "count": 369
     },
     {
       "name": "software engineering",
-      "count": 119
+      "count": 122
     },
     {
       "name": "software-engineering",
-      "count": 70
+      "count": 66
     },
     {
       "name": "media",
@@ -144,15 +144,15 @@
     },
     {
       "name": "finance",
-      "count": 38
-    },
-    {
-      "name": "ai",
-      "count": 26
+      "count": 35
     },
     {
       "name": "business",
       "count": 26
+    },
+    {
+      "name": "ai",
+      "count": 25
     }
   ]
 }
