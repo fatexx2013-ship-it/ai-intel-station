@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T00:30:06.391Z",
+    "generatedAt": "2026-12-04T00:30:05.559Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
       "start": "20261127",
       "end": "20261203"
     },
-    "totalItems": 619,
-    "aiItems": 603
+    "totalItems": 658,
+    "aiItems": 641
   },
   "days": [
     {
@@ -43,18 +43,18 @@
     },
     {
       "date": "20261203",
-      "total": 28,
-      "ai": 28
+      "total": 67,
+      "ai": 66
     }
   ],
   "topKeywords": [
     {
       "kw": "silent failure",
-      "count": 42
+      "count": 44
     },
     {
       "kw": "agent reliability",
-      "count": 35
+      "count": 37
     },
     {
       "kw": "ai video generation",
@@ -66,7 +66,7 @@
     },
     {
       "kw": "data integrity",
-      "count": 25
+      "count": 26
     },
     {
       "kw": "prompt engineering",
@@ -82,77 +82,77 @@
     },
     {
       "kw": "acceptance criteria",
-      "count": 19
+      "count": 20
     },
     {
       "kw": "ai agent",
       "count": 17
     },
     {
+      "kw": "video generation",
+      "count": 17
+    },
+    {
       "kw": "comfyui",
-      "count": 15
+      "count": 16
     },
     {
       "kw": "open source",
-      "count": 15
+      "count": 16
     },
     {
       "kw": "unattended automation",
       "count": 15
     },
     {
-      "kw": "video generation",
-      "count": 15
+      "kw": "ai agents",
+      "count": 14
     },
     {
       "kw": "observability",
       "count": 14
     },
     {
-      "kw": "ai agents",
+      "kw": "anthropic",
       "count": 13
     },
     {
-      "kw": "anthropic",
-      "count": 12
-    },
-    {
-      "kw": "data validation",
-      "count": 12
+      "kw": "developer tools",
+      "count": 13
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 495
+      "count": 525
     },
     {
       "name": "AI",
-      "count": 369
+      "count": 388
     },
     {
       "name": "software engineering",
-      "count": 122
+      "count": 131
     },
     {
       "name": "software-engineering",
-      "count": 66
+      "count": 68
     },
     {
       "name": "media",
-      "count": 45
+      "count": 50
     },
     {
       "name": "finance",
-      "count": 35
+      "count": 37
     },
     {
       "name": "business",
-      "count": 26
+      "count": 27
     },
     {
       "name": "ai",
-      "count": 25
+      "count": 27
     }
   ]
 }
