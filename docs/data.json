@@ -5,25 +5,18 @@
   },
   "news": [
     {
-      "date": "2026-12-06",
-      "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
-      "desc": "IT之家 12 月 6 日消息，据彭博社报道，美国司法部长托德・布兰奇当地时间 12 月 6 日在 ABC 新闻《This Week》节目中表示，司法部没有证据表明英伟达或其 CEO 黄仁勋实施了任何犯罪行为。▲ 托德・…",
+      "date": "2026-12-07",
+      "title": "华为 MatePad Pro Max 等平板 HarmonyOS 7.0.0.130 新版本详情公布，含 AI 快捷栏、待机屏保等",
+      "desc": "IT之家 12 月 7 日消息，华为 MatePad Pro Max 等平板已于本月初率先推送了鸿蒙 HarmonyOS 7.0.0.130 版本升级，实装了 AI 快捷栏功能，同时还带来了多屏协同解锁能力。IT之家注意…",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/788.htm"
+      "url": "https://www.ithome.com/1/037/840.htm"
     },
     {
-      "date": "2026-12-06",
-      "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
-      "desc": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、MacBook Air、…",
+      "date": "2026-12-07",
+      "title": "遇事不决问妈祖：开发者利用苹果 AirPods 运动传感器打造闽南民俗掷筊 App“博杯”",
+      "desc": "IT之家 12 月 7 日消息，在闽南传统民间信仰中，人们经常通过“掷筊”的方式向妈祖等神明以及自家祖先请示。日常生活中，也有人使用硬币、橡皮擦、鞋子等物品代替传统筊杯。如今，有开发者 @yetone 推出了一款名为《博…",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/792.htm"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
-      "desc": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智…",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/793.htm"
+      "url": "https://www.ithome.com/1/037/842.htm"
     },
     {
       "date": "2026-12-06",
@@ -151,132 +144,132 @@
     {
       "repo": "Niko1221/Strata",
       "lang": "C++",
-      "today": 1171,
-      "stars": 53278,
+      "today": 1170,
+      "stars": 54097,
       "desc": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。"
     },
     {
       "repo": "bitcoin/bitcoin",
       "lang": "C++",
       "today": 276,
-      "stars": 91566,
+      "stars": 91733,
       "desc": "Bitcoin Core集成/暂存树"
     },
     {
       "repo": "andrewyng/openworker",
       "lang": "Python",
-      "today": 498,
-      "stars": 21226,
+      "today": 427,
+      "stars": 21419,
       "desc": "暂无项目简介。"
     },
     {
       "repo": "jundot/omlx",
       "lang": "Python",
-      "today": 307,
-      "stars": 24673,
+      "today": 306,
+      "stars": 24778,
       "desc": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理"
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "lang": "C++",
+      "today": 304,
+      "stars": 3468,
+      "desc": "针对 NVIDIA Blackwell 优化的本地推理引擎"
     },
     {
       "repo": "Infisical/infisical",
       "lang": "TypeScript",
       "today": 702,
-      "stars": 32422,
+      "stars": 32621,
       "desc": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "lang": "TypeScript",
       "today": 405,
-      "stars": 61258,
+      "stars": 61378,
       "desc": "适用于编码代理的 Chrome DevTools"
-    },
-    {
-      "repo": "debpalash/VoiceStudio",
-      "lang": "Python",
-      "today": 736,
-      "stars": 124183,
-      "desc": "VoiceStudio 是一款开源的、完全本地化的 ElevenLabs 替代产品，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物制作。"
     },
     {
       "repo": "RinDig/icm-architect",
       "lang": "Python",
-      "today": 2810,
-      "stars": 6964,
+      "today": 2723,
+      "stars": 7396,
       "desc": "代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区"
     },
     {
       "repo": "unslothai/unsloth",
       "lang": "Python",
       "today": 476,
-      "stars": 81546,
+      "stars": 81693,
       "desc": "用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
     },
     {
       "repo": "thesysdev/openui",
       "lang": "TypeScript",
-      "today": 1055,
-      "stars": 18994,
+      "today": 1056,
+      "stars": 19399,
       "desc": "生成式UI的开放标准"
     }
   ],
   "agentFrameworks": [
     {
       "repo": "anomalyco/opencode",
-      "stars": 231373,
+      "stars": 231430,
       "lang": "TypeScript",
       "desc": "开源编码代理。"
     },
     {
       "repo": "anthropics/claude-code",
-      "stars": 158319,
+      "stars": 158352,
       "lang": "TypeScript",
-      "desc": "Claude Code 是一款智能编码工具，它存在于您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码以及处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+      "desc": "Claude Code是一款智能编码工具，运行在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理Git工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
     },
     {
       "repo": "Significant-Gravitas/AutoGPT",
-      "stars": 188305,
+      "stars": 188319,
       "lang": "Python",
       "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
     },
     {
       "repo": "openai/codex",
-      "stars": 137468,
+      "stars": 137486,
       "lang": "Rust",
       "desc": "在终端中运行的轻量级编码代理"
     },
     {
       "repo": "google-gemini/gemini-cli",
-      "stars": 109690,
+      "stars": 109705,
       "lang": "TypeScript",
-      "desc": "一款开源人工智能代理，将Gemini的强大功能直接带入您的终端。"
+      "desc": "一款开源人工智能代理，将 Gemini 的强大功能直接带入您的终端。"
     },
     {
       "repo": "FoundationAgents/MetaGPT",
-      "stars": 71577,
+      "stars": 71578,
       "lang": "Python",
       "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
     },
     {
       "repo": "microsoft/autogen",
-      "stars": 61971,
+      "stars": 61973,
       "lang": "Python",
       "desc": "用于自主人工智能的编程框架"
     },
     {
       "repo": "crewAIInc/crewAI",
-      "stars": 61576,
+      "stars": 61584,
       "lang": "Python",
-      "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
+      "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI使代理能够无缝协作，应对复杂任务。"
     },
     {
       "repo": "HKUDS/nanobot",
-      "stars": 50586,
+      "stars": 50590,
       "lang": "Python",
       "desc": "您的轻量级开源个人代理。"
     },
     {
       "repo": "openai/openai-agents-python",
-      "stars": 31073,
+      "stars": 31076,
       "lang": "Python",
       "desc": "一个轻量级、功能强大的多智能体工作流框架"
     }
@@ -284,63 +277,63 @@
   "skills": [
     {
       "repo": "obra/superpowers",
-      "stars": 333749,
+      "stars": 333955,
       "lang": "Shell",
       "desc": "一个行之有效的代理技能框架和软件开发方法。"
     },
     {
       "repo": "mattpocock/skills",
-      "stars": 341066,
+      "stars": 341313,
       "lang": "Shell",
       "desc": "真正工程师的技能。直接来自我的.agents目录。"
     },
     {
       "repo": "affaan-m/ECC",
-      "stars": 317545,
+      "stars": 317753,
       "lang": "JavaScript",
-      "desc": "代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。"
+      "desc": "代理性能优化系统。针对 Claude Code、Codex、Opencode、Cursor 等工具的技能、直觉、记忆、安全性和“研究先行”开发。"
     },
     {
       "repo": "anthropics/skills",
-      "stars": 205048,
+      "stars": 205174,
       "lang": "Python",
-      "desc": "客服代表技能的公共存储库"
+      "desc": "客服代表技能的公开存储库"
     },
     {
       "repo": "Shubhamsaboo/awesome-llm-apps",
-      "stars": 147064,
+      "stars": 147092,
       "lang": "Python",
       "desc": "100 多个 AI 代理、代理技能和 RAG 应用 - 免费且开源。"
     },
     {
       "repo": "addyosmani/agent-skills",
-      "stars": 123013,
+      "stars": 123089,
       "lang": "JavaScript",
       "desc": "适用于 AI 编码代理的生产级工程技能。"
     },
     {
       "repo": "mvanhorn/last30days-skill",
-      "stars": 81350,
+      "stars": 81480,
       "lang": "Python",
       "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
     },
     {
       "repo": "tt-a1i/archify",
-      "stars": 104354,
+      "stars": 104616,
       "lang": "JavaScript",
       "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "stars": 64725,
+      "stars": 64798,
       "lang": "JavaScript",
-      "desc": "适用于 Claude Code 和 AI 代理的营销技能。CRO、文案撰写、SEO、分析和增长工程。"
+      "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
     },
     {
       "repo": "blader/humanizer",
-      "stars": 77647,
+      "stars": 77741,
       "lang": "Python",
-      "desc": "可从文本中去除 AI 生成写作迹象的客服代表技能"
+      "desc": "可从文本中去除人工智能生成写作迹象的客服代表技能"
     }
   ],
   "boards": [
