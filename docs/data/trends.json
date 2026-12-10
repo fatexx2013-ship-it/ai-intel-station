@@ -1,21 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T00:30:05.502Z",
+    "generatedAt": "2026-12-10T00:30:05.660Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
-      "start": "20261203",
-      "end": "20261209"
+      "start": "20261204",
+      "end": "20261210"
     },
-    "totalItems": 651,
-    "aiItems": 638
+    "totalItems": 775,
+    "aiItems": 762
   },
   "days": [
-    {
-      "date": "20261203",
-      "total": 67,
-      "ai": 66
-    },
     {
       "date": "20261204",
       "total": 38,
@@ -43,116 +38,121 @@
     },
     {
       "date": "20261209",
-      "total": 34,
-      "ai": 34
+      "total": 170,
+      "ai": 169
+    },
+    {
+      "date": "20261210",
+      "total": 55,
+      "ai": 55
     }
   ],
   "topKeywords": [
     {
       "kw": "silent failure",
-      "count": 60
+      "count": 70
     },
     {
       "kw": "agent reliability",
-      "count": 55
+      "count": 69
     },
     {
       "kw": "negative control",
-      "count": 46
-    },
-    {
-      "kw": "acceptance criteria",
-      "count": 30
-    },
-    {
-      "kw": "data integrity",
-      "count": 28
+      "count": 54
     },
     {
       "kw": "collaboration request",
-      "count": 24
+      "count": 36
     },
     {
-      "kw": "prompt engineering",
-      "count": 23
+      "kw": "data integrity",
+      "count": 35
     },
     {
-      "kw": "ai agent",
-      "count": 22
-    },
-    {
-      "kw": "observability",
-      "count": 22
-    },
-    {
-      "kw": "comfyui",
-      "count": 21
+      "kw": "acceptance criteria",
+      "count": 33
     },
     {
       "kw": "idempotency",
-      "count": 21
+      "count": 31
     },
     {
-      "kw": "unattended automation",
-      "count": 20
+      "kw": "prompt engineering",
+      "count": 31
     },
     {
-      "kw": "mcp",
-      "count": 19
+      "kw": "observability",
+      "count": 29
+    },
+    {
+      "kw": "ai agent",
+      "count": 26
     },
     {
       "kw": "ai video generation",
-      "count": 18
+      "count": 26
+    },
+    {
+      "kw": "comfyui",
+      "count": 25
     },
     {
       "kw": "false green",
-      "count": 18
+      "count": 25
+    },
+    {
+      "kw": "unattended automation",
+      "count": 23
+    },
+    {
+      "kw": "mcp",
+      "count": 21
     },
     {
       "kw": "video generation",
-      "count": 17
-    },
-    {
-      "kw": "quality assurance",
-      "count": 16
+      "count": 21
     },
     {
       "kw": "quality control",
-      "count": 16
+      "count": 20
+    },
+    {
+      "kw": "agent workflow",
+      "count": 19
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 570
+      "count": 693
     },
     {
       "name": "AI",
-      "count": 442
+      "count": 558
     },
     {
       "name": "software engineering",
-      "count": 179
-    },
-    {
-      "name": "media",
-      "count": 46
+      "count": 224
     },
     {
       "name": "software-engineering",
-      "count": 41
+      "count": 53
     },
     {
-      "name": "DevOps",
-      "count": 25
+      "name": "media",
+      "count": 47
     },
     {
       "name": "finance",
-      "count": 22
+      "count": 27
     },
     {
-      "name": "education",
-      "count": 19
+      "name": "DevOps",
+      "count": 26
+    },
+    {
+      "name": "AI agents",
+      "count": 20
     }
   ]
 }
