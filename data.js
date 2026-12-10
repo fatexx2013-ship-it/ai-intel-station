@@ -119,27 +119,6 @@ export const seedPosts = [
 
 export const news = [
   {
-    "date": "2026-12-10",
-    "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金",
-    "desc": "IT之家 12 月 10 日消息，英伟达（Nvidia）在当地时间周三提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元（IT之家注：现汇率约合 6.7 元人民币），并且在 2028 财年结束前，不再领取任何额外…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/039/578.htm"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "OpenAI 公布 ChatGPT 单次查询能耗数据：耗电中位数约 0.33 瓦时",
-    "desc": "IT之家 12 月 10 日消息，当地时间 12 月 9 日（周三），OpenAI 发布了一份报告，公布了他们对 2026 年 7 月处理一次 ChatGPT 或 Codex 查询所耗费的电量和水量的“最佳估算值”。这些…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/039/579.htm"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "OpenAI 在 ChatGPT 中上线新的干预机制，可自动发出警告并终止有害对话",
-    "desc": "IT之家 12 月 10 日消息，当地时间周三，OpenAI 宣布在 ChatGPT 聊天机器人中上线新的干预机制，以便更快速地阻断“潜在有害的互动”。这些措施包括自动发出警告、终止对话以及限制账户访问。这项干预机制的推…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/039/581.htm"
-  },
-  {
     "date": "2026-12-09",
     "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
     "desc": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
@@ -195,7 +174,7 @@ export const models = [
     "vendor": "Google",
     "name": "Nano Banana 3",
     "date": "2026-12-09",
-    "desc": "Nano Banana 3（Gemini Nano Banana 3）是谷歌的图像生成和编辑模型，是 Nano Banana 2 的下一代产品，上下文 131k。",
+    "desc": "Nano Banana 3（Gemini Nano Banana 3）是谷歌的图像生成和编辑模型，是 Nano Banana 2 的继任者，上下文 131k。",
     "url": "https://openrouter.ai/google/gemini-nano-banana-3"
   },
   {
@@ -209,14 +188,14 @@ export const models = [
     "vendor": "Qwen",
     "name": "Qwen4 35B A3B",
     "date": "2026-12-04",
-    "desc": "Qwen4-35B-A3B 是阿里巴巴 Qwen 团队推出的开放权重多模态模型，与 Qwen4 Max 采用相同的架构。，上下文 1049k。",
+    "desc": "Qwen4-35B-A3B 是阿里巴巴 Qwen 团队推出的开放权重多模态模型，基于与 Qwen4 Max 相同的架构构建。，上下文 1049k。",
     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
   },
   {
     "vendor": "Qwen",
     "name": "Qwen4 35B A3B (TEE)",
     "date": "2026-12-04",
-    "desc": "Qwen4-35B-A3B 是阿里巴巴 Qwen 团队推出的开放权重多模态模型，与 Qwen4 Max 采用相同的架构。，上下文 1049k。",
+    "desc": "Qwen4-35B-A3B 是阿里巴巴 Qwen 团队推出的开放权重多模态模型，基于与 Qwen4 Max 相同的架构构建。，上下文 1049k。",
     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee"
   },
   {
@@ -267,71 +246,71 @@ export const trending = [
   {
     "repo": "magnitudedev/magnitude",
     "lang": "Rust",
-    "today": 1585,
-    "stars": 14755,
-    "desc": "开源推理引擎，可将模型分散到您的 GPU、RAM 和 SSD 中，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
+    "today": 1598,
+    "stars": 15508,
+    "desc": "开源推理引擎，可将模型分布在您的 GPU、RAM 和 SSD 上，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel，或仅使用 CPU。"
   },
   {
     "repo": "BitterSecurity/Decepticon",
     "lang": "Python",
-    "today": 602,
-    "stars": 9915,
+    "today": 601,
+    "stars": 10297,
     "desc": "用于红队的自主黑客代理"
   },
   {
     "repo": "unslothai/unsloth",
     "lang": "Python",
     "today": 344,
-    "stars": 82853,
-    "desc": "用于运行和训练大语言模型（LLM）及扩散模型的本地用户界面。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+    "stars": 83046,
+    "desc": "用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
   },
   {
     "repo": "hindsightai/hindsight",
     "lang": "Python",
-    "today": 1563,
-    "stars": 68330,
+    "today": 1573,
+    "stars": 68880,
     "desc": "Hindsight：会学习的代理记忆"
   },
   {
     "repo": "ruvnet/ruflo",
     "lang": "TypeScript",
-    "today": 470,
-    "stars": 83792,
-    "desc": "🌊 原创的代理工具。部署智能多主体集群，协调自主工作流，并构建对话式人工智能系统。具备自适应记忆、自学习智能、联合、向量 RAG 集成以及原生 Claude Code/Codex/Hermes 等众多集成功能"
+    "today": 465,
+    "stars": 83956,
+    "desc": "🌊 原生代理工具。部署智能多参与者群组，协调自主工作流，并构建对话式人工智能系统。具备自适应记忆、自学习智能、联邦、向量RAG集成以及原生Claude Code/Codex/Hermes等众多集成功能"
   },
   {
     "repo": "mksglu/context-mode",
     "lang": "JavaScript",
-    "today": 175,
-    "stars": 35372,
+    "today": 114,
+    "stars": 35588,
     "desc": "免费的本地插件，可将工具输出排除在您的编码代理的上下文窗口之外。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。"
   },
   {
     "repo": "PurpleDoubleD/locally-uncensored",
     "lang": "TypeScript",
-    "today": 463,
-    "stars": 6294,
+    "today": 504,
+    "stars": 6724,
     "desc": "适用于您桌面的多合一本地 AI 工作室：一款免费的开源应用程序，集聊天、图像和视频生成以及编码代理于一身。Windows 和 Linux。无需 Docker、无需终端、无需云。"
   },
   {
     "repo": "langbot-app/LangBot",
     "lang": "Python",
-    "today": 387,
-    "stars": 20585,
-    "desc": "用于构建智能体式即时消息机器人的生产级平台 - 生产级多平台智能机器人开发平台/智能体、知识库编排、插件系统/Discord/Slack/LINE/Telegram/微信（企业微信、企微智能机器人、公众号）/飞书/钉钉/QQ/Matrix 等机器人，例如与 ChatGPT (GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw/hermes agent、deerflow"
+    "today": 265,
+    "stars": 20999,
+    "desc": "生产级多平台智能机器人开发平台/工作流、Agent、知识库编排、插件系统/Discord/Slack/LINE/Telegram/微信（企业微信、企微智能机器人、公众号）/飞书/钉钉/QQ/Matrix 等平台的机器人，例如与 ChatGPT (GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw/hermes agent、Multica"
   },
   {
     "repo": "ethanplusai/sellbird",
     "lang": "Python",
-    "today": 241,
-    "stars": 9772,
-    "desc": "Sellbird（前身为Harvey）：一款基于您的Claude或ChatGPT套餐运行的开源外联平台。该平台可查找公司和决策者、验证电子邮件、撰写个性化的陌生拜访电子邮件、发送邮件并处理回复。"
+    "today": 264,
+    "stars": 10104,
+    "desc": "Sellbird（前身为Harvey）：在您的Claude或ChatGPT套餐上运行的开源外联平台。该平台可查找公司和决策者，验证电子邮件，撰写个性化的陌生拜访电子邮件，发送邮件并处理回复。"
   },
   {
     "repo": "rancher/rancher",
     "lang": "Go",
-    "today": 168,
-    "stars": 26365,
+    "today": 169,
+    "stars": 26423,
     "desc": "完整的集装箱管理平台"
   }
 ];
@@ -339,61 +318,61 @@ export const trending = [
 export const agentFrameworks = [
   {
     "repo": "anomalyco/opencode",
-    "stars": 232066,
+    "stars": 232167,
     "lang": "TypeScript",
     "desc": "开源编码代理。"
   },
   {
     "repo": "anthropics/claude-code",
-    "stars": 158688,
+    "stars": 158746,
     "lang": "TypeScript",
-    "desc": "Claude Code 是一款智能编码工具，它驻留在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码以及处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+    "desc": "Claude Code是一款智能编码工具，运行在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码以及处理Git工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
   },
   {
     "repo": "Significant-Gravitas/AutoGPT",
-    "stars": 188393,
+    "stars": 188409,
     "lang": "Python",
-    "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
+    "desc": "AutoGPT 为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
   },
   {
     "repo": "openai/codex",
-    "stars": 137773,
+    "stars": 137833,
     "lang": "Rust",
-    "desc": "在终端中运行的轻量级编码代理"
+    "desc": "在您的终端中运行的轻量级编码代理"
   },
   {
     "repo": "google-gemini/gemini-cli",
-    "stars": 109841,
+    "stars": 109854,
     "lang": "TypeScript",
-    "desc": "一款开源人工智能代理，将 Gemini 的强大功能直接带入您的终端。"
+    "desc": "一款开源人工智能代理，将Gemini的强大功能直接带入您的终端。"
   },
   {
     "repo": "FoundationAgents/MetaGPT",
-    "stars": 71603,
+    "stars": 71608,
     "lang": "Python",
     "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
   },
   {
     "repo": "microsoft/autogen",
-    "stars": 61983,
+    "stars": 61986,
     "lang": "Python",
-    "desc": "用于自主式人工智能的编程框架"
+    "desc": "用于自主型人工智能的编程框架"
   },
   {
     "repo": "crewAIInc/crewAI",
-    "stars": 61656,
+    "stars": 61679,
     "lang": "Python",
     "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
   },
   {
     "repo": "HKUDS/nanobot",
-    "stars": 50655,
+    "stars": 50667,
     "lang": "Python",
     "desc": "您的轻量级开源个人代理。"
   },
   {
     "repo": "openai/openai-agents-python",
-    "stars": 31123,
+    "stars": 31132,
     "lang": "Python",
     "desc": "一个轻量级、功能强大的多智能体工作流框架"
   }
@@ -402,62 +381,62 @@ export const agentFrameworks = [
 export const skills = [
   {
     "repo": "obra/superpowers",
-    "stars": 335478,
+    "stars": 335710,
     "lang": "Shell",
-    "desc": "一个行之有效的代理技能框架和软件开发方法。"
+    "desc": "行之有效的代理技能框架和软件开发方法。"
   },
   {
     "repo": "mattpocock/skills",
-    "stars": 343620,
+    "stars": 343959,
     "lang": "Shell",
     "desc": "真正工程师的技能。直接来自我的.agents目录。"
   },
   {
     "repo": "affaan-m/ECC",
-    "stars": 320222,
+    "stars": 320479,
     "lang": "JavaScript",
-    "desc": "代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究先行开发。"
+    "desc": "代理性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究先行开发。"
   },
   {
     "repo": "anthropics/skills",
-    "stars": 206373,
+    "stars": 206536,
     "lang": "Python",
-    "desc": "客服代表技能的公开存储库"
+    "desc": "客服代表技能的公共存储库"
   },
   {
     "repo": "Shubhamsaboo/awesome-llm-apps",
-    "stars": 147459,
+    "stars": 147503,
     "lang": "Python",
-    "desc": "100 多个 AI 代理、代理技能和 RAG 应用——免费且开源。"
+    "desc": "100 多个 AI 代理、代理技能和 RAG 应用 - 免费且开源。"
   },
   {
     "repo": "addyosmani/agent-skills",
-    "stars": 123803,
+    "stars": 123869,
     "lang": "JavaScript",
     "desc": "适用于 AI 编码代理的生产级工程技能。"
   },
   {
     "repo": "mvanhorn/last30days-skill",
-    "stars": 82820,
+    "stars": 82997,
     "lang": "Python",
     "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
   },
   {
     "repo": "tt-a1i/archify",
-    "stars": 106879,
+    "stars": 107143,
     "lang": "JavaScript",
     "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
   },
   {
     "repo": "coreyhaines31/marketingskills",
-    "stars": 65425,
+    "stars": 65517,
     "lang": "JavaScript",
-    "desc": "适用于 Claude Code 和 AI 代理的营销技能。CRO、文案撰写、SEO、分析和增长工程。"
+    "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
   },
   {
     "repo": "blader/humanizer",
-    "stars": 78822,
+    "stars": 78989,
     "lang": "Python",
-    "desc": "可从文本中去除 AI 生成写作痕迹的客服代表技能"
+    "desc": "可从文本中去除 AI 生成写作痕迹的代理技能"
   }
 ];
