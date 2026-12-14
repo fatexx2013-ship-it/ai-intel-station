@@ -120,24 +120,10 @@ export const seedPosts = [
 export const news = [
   {
     "date": "2026-12-14",
-    "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐",
-    "desc": "IT之家 12 月 14 日消息，微软公司总裁布拉德 · 史密斯（Brad Smith）呼吁即将上任的美国民主党主导的国会加快人工智能监管的步伐。他表示，需要建立法律护栏，让美国民众相信人工智能可以成为一股向善的力量。史…",
+    "title": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
+    "desc": "IT之家 12 月 14 日消息，据游戏媒体 IGN 今天报道，微软现已承认，XBOX 平台的 AI 审核工具导致部分《GTA6》玩家账号被误封。据IT之家了解，《GTA6》会在玩家完成第二章“失乐园”的所有主线任务、前…",
     "source": "IT之家",
-    "url": "https://www.ithome.com/1/041/278.htm"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究",
-    "desc": "IT之家 12 月 14 日消息，人工智能（AI）或许正让伪造科学数据变得前所未有地容易，但它同样也可能成为学术界打击科研不端行为的最有力武器。IT之家注意到，科研诚信初创公司 Blacklight 当地时间 12 月 …",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/041/280.htm"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "古尔曼：苹果 HomeView 27.3 系统新增的“第三方 AI 应用”并非直接原生运行于本地，实为通过手机 CarPlay 模式运行",
-    "desc": "IT之家 12 月 14 日消息，古尔曼在最新一期彭博社“Power On”通讯中表示，苹果已在当地时间 12 月 10 日发布的 HomeView 27.3 系统版本中加入第三方 AI 应用支持，不过此次更新的实现方式…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/041/281.htm"
+    "url": "https://www.ithome.com/1/041/634.htm"
   },
   {
     "date": "2026-12-13",
@@ -237,7 +223,7 @@ export const models = [
     "vendor": "MiniMax",
     "name": "MiniMax M4",
     "date": "2026-12-03",
-    "desc": "MiniMax M4 是 MiniMax 推出的旗舰级开放权重多模态推理模型，拥有 660 亿个激活参数/ 2，上下文 1000k。",
+    "desc": "MiniMax M4 是 MiniMax 推出的旗舰级开放权重多模态推理模型，具有 660 亿个激活参数/ 2，上下文 1000k。",
     "url": "https://openrouter.ai/minimax/minimax-m4"
   },
   {
@@ -268,132 +254,132 @@ export const trending = [
     "repo": "mksglu/context-mode",
     "lang": "JavaScript",
     "today": 1059,
-    "stars": 39038,
-    "desc": "免费的本地插件，可将工具输出排除在您的编码代理的上下文窗口之外。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。"
+    "stars": 39714,
+    "desc": "免费的本地插件，可将工具输出排除在您的编码代理的上下文窗口之外。沙盒和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。"
   },
   {
     "repo": "DietrichGebert/ponytail",
     "lang": "JavaScript",
     "today": 1316,
-    "stars": 211930,
-    "desc": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。"
+    "stars": 212676,
+    "desc": "让您的 AI 代理像房间里最懒的高级开发者一样思考。最好的代码是您从未写过的代码。"
   },
   {
     "repo": "cloudflare/security-audit-skill",
     "lang": "JavaScript",
     "today": 820,
-    "stars": 87022,
+    "stars": 87352,
     "desc": "一种用于多阶段安全审计的编码代理技能，提供经过独立验证、可由机器读取的审计结果"
   },
   {
     "repo": "twobirdsfly/Hentai-Park",
     "lang": "TypeScript",
     "today": 1646,
-    "stars": 11604,
+    "stars": 13535,
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
   },
   {
     "repo": "koala73/worldmonitor",
     "lang": "TypeScript",
     "today": 604,
-    "stars": 94147,
-    "desc": "开源实时全球情报仪表板、REST API和MCP服务器——实时地缘政治、冲突、航运瓶颈、市场和国家风险。"
+    "stars": 94552,
+    "desc": "开源实时全球情报仪表板、REST API和MCP服务器——实时地缘政治、冲突、航运咽喉要道、市场和国家风险。"
   },
   {
     "repo": "KeygraphHQ/shannon",
     "lang": "TypeScript",
     "today": 83,
-    "stars": 53387,
+    "stars": 53717,
     "desc": "Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。"
   },
   {
     "repo": "AlexsJones/llmfit",
     "lang": "Rust",
     "today": 202,
-    "stars": 40175,
-    "desc": "数百种模型和提供商。一个命令即可找到在您的硬件上运行的内容。"
+    "stars": 40461,
+    "desc": "数百种模型和提供商。只需一个命令，即可找到在您的硬件上运行的内容。"
   },
   {
     "repo": "NousResearch/hermes-agent",
     "lang": "Python",
     "today": 576,
-    "stars": 271656,
+    "stars": 271928,
     "desc": "与您共同成长的代理商"
   },
   {
     "repo": "shiyu-coder/Kronos",
     "lang": "Python",
     "today": 67,
-    "stars": 49059,
+    "stars": 49209,
     "desc": "Kronos：金融市场语言的基础模型"
   },
   {
     "repo": "MervinPraison/PraisonAI",
     "lang": "Python",
     "today": 31,
-    "stars": 10281,
-    "desc": "面向受严格监管的团队以及希望在自己电脑上使用人工智能的任何人的私人人工智能代理。完全离线运行的开源 Python 代理框架。"
+    "stars": 10446,
+    "desc": "面向受严格监管的团队以及希望在自己电脑上使用人工智能的任何人的私有化人工智能代理。完全离线运行的开源 Python 代理框架。"
   }
 ];
 
 export const agentFrameworks = [
   {
     "repo": "anomalyco/opencode",
-    "stars": 232854,
+    "stars": 232943,
     "lang": "Rust",
     "desc": "开源编码代理。"
   },
   {
     "repo": "anthropics/claude-code",
-    "stars": 159174,
+    "stars": 159225,
     "lang": "TypeScript",
-    "desc": "Claude Code 是一款智能编码工具，它驻留在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+    "desc": "Claude Code 是一款智能编码工具，运行在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来完成。"
   },
   {
     "repo": "Significant-Gravitas/AutoGPT",
-    "stars": 188498,
+    "stars": 188503,
     "lang": "Python",
     "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
   },
   {
     "repo": "openai/codex",
-    "stars": 138266,
+    "stars": 138388,
     "lang": "Rust",
     "desc": "在终端中运行的轻量级编码代理"
   },
   {
     "repo": "google-gemini/gemini-cli",
-    "stars": 109947,
+    "stars": 109961,
     "lang": "TypeScript",
     "desc": "一款开源人工智能代理，将 Gemini 的强大功能直接带入您的终端。"
   },
   {
     "repo": "FoundationAgents/MetaGPT",
-    "stars": 71635,
+    "stars": 71691,
     "lang": "Python",
     "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
   },
   {
     "repo": "microsoft/autogen",
-    "stars": 61999,
+    "stars": 62002,
     "lang": "Python",
     "desc": "用于自主人工智能的编程框架"
   },
   {
     "repo": "crewAIInc/crewAI",
-    "stars": 61842,
+    "stars": 61859,
     "lang": "Python",
     "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
   },
   {
     "repo": "HKUDS/nanobot",
-    "stars": 50739,
+    "stars": 50749,
     "lang": "Python",
     "desc": "您的轻量级开源个人代理。"
   },
   {
     "repo": "openai/openai-agents-python",
-    "stars": 31214,
+    "stars": 31234,
     "lang": "Python",
     "desc": "一个轻量级、功能强大的多智能体工作流框架"
   }
@@ -402,62 +388,62 @@ export const agentFrameworks = [
 export const skills = [
   {
     "repo": "obra/superpowers",
-    "stars": 337327,
+    "stars": 337535,
     "lang": "Shell",
     "desc": "行之有效的代理技能框架和软件开发方法。"
   },
   {
     "repo": "mattpocock/skills",
-    "stars": 346307,
+    "stars": 346696,
     "lang": "Shell",
     "desc": "真正工程师的技能。直接来自我的.agents目录。"
   },
   {
     "repo": "affaan-m/ECC",
-    "stars": 322447,
+    "stars": 322607,
     "lang": "JavaScript",
-    "desc": "代理性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和“研究先行”开发。"
+    "desc": "代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究先行开发。"
   },
   {
     "repo": "anthropics/skills",
-    "stars": 207760,
+    "stars": 207887,
     "lang": "Python",
     "desc": "客服代表技能的公共存储库"
   },
   {
     "repo": "Shubhamsaboo/awesome-llm-apps",
-    "stars": 147992,
+    "stars": 148040,
     "lang": "Python",
     "desc": "100 多个 AI 代理、代理技能和 RAG 应用 - 免费且开源。"
   },
   {
     "repo": "addyosmani/agent-skills",
-    "stars": 124586,
+    "stars": 124656,
     "lang": "JavaScript",
     "desc": "适用于 AI 编码代理的生产级工程技能。"
   },
   {
     "repo": "mvanhorn/last30days-skill",
-    "stars": 84126,
+    "stars": 84267,
     "lang": "Python",
     "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
   },
   {
     "repo": "tt-a1i/archify",
-    "stars": 109645,
+    "stars": 109921,
     "lang": "JavaScript",
     "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
   },
   {
     "repo": "coreyhaines31/marketingskills",
-    "stars": 66146,
+    "stars": 66205,
     "lang": "JavaScript",
     "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
   },
   {
     "repo": "blader/humanizer",
-    "stars": 80334,
+    "stars": 80495,
     "lang": "Python",
-    "desc": "可从文本中去除 AI 生成写作迹象的客服代表技能"
+    "desc": "可从文本中去除 AI 生成写作痕迹的客服代表技能"
   }
 ];
