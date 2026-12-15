@@ -120,24 +120,17 @@ export const seedPosts = [
 export const news = [
   {
     "date": "2026-12-15",
-    "title": "加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能",
-    "desc": "IT之家 12 月 15 日消息，加拿大政府当地时间 14 日宣布推出共计 6 章的英法双语免费国民 AI“通识课”，旨在帮助民众理解和使用人工智能。IT之家了解到，这项课程是加拿大国家人工智能素养计划的一部分。该计划由…",
+    "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+    "desc": "IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露，位于美国得克萨斯州阿比林的数据中心（归属 OpenAI“星际之门”计划）现已全面…",
     "source": "IT之家",
-    "url": "https://www.ithome.com/1/041/978.htm"
+    "url": "https://www.ithome.com/1/042/490.htm"
   },
   {
     "date": "2026-12-15",
-    "title": "腾讯 WorkBuddy 接入近 50 款 AI 创作工具，号称一个工作台走完创作全链路",
-    "desc": "IT之家 12 月 15 日消息，今天（15 日）午间，腾讯 WorkBuddy 官方宣布：截至目前，近 50 家头部 AI 创作工具已通过「Buddy 应用」上线 WorkBuddy，覆盖漫剧、短视频、有声播客、音乐等…",
+    "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+    "desc": "IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能，支持用户通过自然语音（支持 70 多种语言和方言）交互同时委派多项任务…",
     "source": "IT之家",
-    "url": "https://www.ithome.com/1/041/982.htm"
-  },
-  {
-    "date": "2026-12-15",
-    "title": "曝英伟达罕见允许亚马逊采购 AI 芯片推迟一年付款，允许 Meta 公司推迟 90 天付款",
-    "desc": "IT之家 12 月 15 日消息，据英国《金融时报》今日报道，英伟达告知亚马逊，其芯片采购的付款可推迟长达一年，涉及金额高达数百亿美元。报道称，英伟达向亚马逊提供了最长 12 个月的芯片付款延期窗口。亚马逊现在即可接收硬…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/041/988.htm"
+    "url": "https://www.ithome.com/1/042/492.htm"
   },
   {
     "date": "2026-12-14",
@@ -199,6 +192,13 @@ export const models = [
     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   },
   {
+    "vendor": "DeepSeek",
+    "name": "DeepSeek V4.1 Flash 1214 (batch)",
+    "date": "2026-12-14",
+    "desc": "DeepSeek V4，上下文 1049k。",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
+  },
+  {
     "vendor": "OpenAI",
     "name": "GPT-6.3 Astra",
     "date": "2026-12-11",
@@ -216,7 +216,7 @@ export const models = [
     "vendor": "Google",
     "name": "Nano Banana 3",
     "date": "2026-12-09",
-    "desc": "Nano Banana 3（Gemini Nano Banana 3）是谷歌的图像生成和编辑模型，是 Nano Banana 2 的继任者，上下文 131k。",
+    "desc": "Nano Banana 3（Gemini Nano Banana 3）是 Google 的图像生成和编辑模型，是 Nano Banana 2 的继任者，上下文 131k。",
     "url": "https://openrouter.ai/google/gemini-nano-banana-3"
   },
   {
@@ -253,147 +253,140 @@ export const models = [
     "date": "2026-12-03",
     "desc": "燧石 1，上下文 262k。",
     "url": "https://openrouter.ai/recursive/flint-v1.1:free"
-  },
-  {
-    "vendor": "Z.ai",
-    "name": "GLM 5.4",
-    "date": "2026-12-02",
-    "desc": "GLM-5，上下文 1049k。",
-    "url": "https://openrouter.ai/z-ai/glm-5.4"
   }
 ];
 
 export const trending = [
   {
+    "repo": "BitterSecurity/Decepticon",
+    "lang": "Python",
+    "today": 1689,
+    "stars": 15097,
+    "desc": "用于红队的自主黑客代理"
+  },
+  {
     "repo": "heygen-com/hyperframes",
     "lang": "TypeScript",
-    "today": 1514,
-    "stars": 104925,
-    "desc": "开源 AI 视频编辑器：使用 Claude Code、Codex 或免费的 Studio 应用编辑您自己的视频片段，或创作和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。"
-  },
-  {
-    "repo": "mksglu/context-mode",
-    "lang": "JavaScript",
-    "today": 1527,
-    "stars": 40548,
-    "desc": "免费的本地插件，可将工具输出排除在您的编码代理上下文窗口之外。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。"
-  },
-  {
-    "repo": "abhinavxd/libredesk",
-    "lang": "Go",
-    "today": 768,
-    "stars": 5121,
-    "desc": "开源、自托管的客户支持平台，采用单个二进制文件。Intercom、Zendesk、Chatwoot 的轻量级替代方案。"
-  },
-  {
-    "repo": "horizon-rust/horizon",
-    "lang": "Rust",
-    "today": 85,
-    "stars": 13195,
-    "desc": "用 Rust 重写的 Minecraft 26.3。"
-  },
-  {
-    "repo": "openai/skills",
-    "lang": "Python",
-    "today": 95,
-    "stars": 29989,
-    "desc": "Codex 技能目录"
-  },
-  {
-    "repo": "Alishahryar1/free-claude-code",
-    "lang": "Python",
-    "today": 496,
-    "stars": 80171,
-    "desc": "通过终端、应用程序、IDE或手机，以及现在通过浏览器（使用OpenClaw等原生浏览器会话，支持多Harness + 多模型，语音支持 + 符合服务条款），免费使用Claude Code、Codex、Antigravity、VSCode、Pi和OpenCode（以及其他6个Harness）（超过13亿个免费代币）。"
-  },
-  {
-    "repo": "twobirdsfly/Hentai-Park",
-    "lang": "TypeScript",
-    "today": 3377,
-    "stars": 15691,
-    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
-  },
-  {
-    "repo": "AlexsJones/llmfit",
-    "lang": "Rust",
-    "today": 547,
-    "stars": 40875,
-    "desc": "数百种模型和提供商。只需一个命令，即可找到在您的硬件上运行的内容。"
-  },
-  {
-    "repo": "KeygraphHQ/shannon",
-    "lang": "TypeScript",
-    "today": 673,
-    "stars": 54211,
-    "desc": "Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。"
+    "today": 3188,
+    "stars": 106078,
+    "desc": "开源 AI 视频编辑器：使用 Claude Code、Codex 或免费的 Studio 应用编辑您自己的视频片段，或创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。"
   },
   {
     "repo": "NousResearch/hermes-agent",
     "lang": "Python",
     "today": 671,
-    "stars": 272415,
+    "stars": 272738,
     "desc": "与您共同成长的代理商"
+  },
+  {
+    "repo": "horizon-rust/horizon",
+    "lang": "Rust",
+    "today": 1215,
+    "stars": 13621,
+    "desc": "用 Rust 重写的 Minecraft 26.3。"
+  },
+  {
+    "repo": "twobirdsfly/Hentai-Park",
+    "lang": "TypeScript",
+    "today": 2655,
+    "stars": 16960,
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+  },
+  {
+    "repo": "obra/superpowers",
+    "lang": "Shell",
+    "today": 589,
+    "stars": 338249,
+    "desc": "行之有效的代理技能框架和软件开发方法。"
+  },
+  {
+    "repo": "mksglu/context-mode",
+    "lang": "JavaScript",
+    "today": 970,
+    "stars": 40906,
+    "desc": "免费的本地插件，可将工具输出内容排除在您的编码代理上下文窗口之外。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。"
+  },
+  {
+    "repo": "shiyu-coder/Kronos",
+    "lang": "Python",
+    "today": 321,
+    "stars": 49337,
+    "desc": "Kronos：金融市场语言的基础模型"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "lang": "Shell",
+    "today": 904,
+    "stars": 347894,
+    "desc": "真正工程师的技能。直接来自我的.agents目录。"
+  },
+  {
+    "repo": "danieldaeschle/rusty-teams",
+    "lang": "Rust",
+    "today": 616,
+    "stars": 1579,
+    "desc": "一款快速的本地 Microsoft Teams 聊天客户端。"
   }
 ];
 
 export const agentFrameworks = [
   {
     "repo": "anomalyco/opencode",
-    "stars": 233143,
+    "stars": 233264,
     "lang": "Rust",
     "desc": "开源编码代理。"
   },
   {
     "repo": "anthropics/claude-code",
-    "stars": 159306,
+    "stars": 159338,
     "lang": "TypeScript",
-    "desc": "Claude Code 是一款智能编码工具，它驻留在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+    "desc": "Claude Code 是一款智能编码工具，驻留在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
   },
   {
     "repo": "Significant-Gravitas/AutoGPT",
-    "stars": 188515,
+    "stars": 188523,
     "lang": "Python",
     "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
   },
   {
     "repo": "openai/codex",
-    "stars": 138533,
+    "stars": 138614,
     "lang": "Rust",
-    "desc": "在您的终端中运行的轻量级编码代理"
+    "desc": "在您的终端中运行的编码代理"
   },
   {
     "repo": "google-gemini/gemini-cli",
-    "stars": 109980,
+    "stars": 109991,
     "lang": "TypeScript",
-    "desc": "一款开源人工智能代理，将 Gemini 的强大功能直接带入您的终端。"
+    "desc": "一款开源人工智能代理，将Gemini的强大功能直接带入您的终端。"
   },
   {
     "repo": "FoundationAgents/MetaGPT",
-    "stars": 71745,
+    "stars": 71754,
     "lang": "Python",
     "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
   },
   {
     "repo": "microsoft/autogen",
-    "stars": 62001,
+    "stars": 62002,
     "lang": "Python",
-    "desc": "用于自主人工智能的编程框架"
+    "desc": "用于自主型人工智能的编程框架"
   },
   {
     "repo": "crewAIInc/crewAI",
-    "stars": 61886,
+    "stars": 61910,
     "lang": "Python",
-    "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
+    "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI使代理能够无缝协作，应对复杂任务。"
   },
   {
     "repo": "HKUDS/nanobot",
-    "stars": 50768,
+    "stars": 50776,
     "lang": "Python",
     "desc": "您的轻量级开源个人代理。"
   },
   {
     "repo": "openai/openai-agents-python",
-    "stars": 31254,
+    "stars": 31265,
     "lang": "Python",
     "desc": "一个轻量级、功能强大的多智能体工作流框架"
   }
@@ -402,62 +395,62 @@ export const agentFrameworks = [
 export const skills = [
   {
     "repo": "obra/superpowers",
-    "stars": 337975,
+    "stars": 338250,
     "lang": "Shell",
-    "desc": "一个行之有效的代理技能框架和软件开发方法。"
+    "desc": "行之有效的代理技能框架和软件开发方法。"
   },
   {
     "repo": "mattpocock/skills",
-    "stars": 347410,
+    "stars": 347897,
     "lang": "Shell",
     "desc": "真正工程师的技能。直接来自我的.agents目录。"
   },
   {
     "repo": "affaan-m/ECC",
-    "stars": 323015,
+    "stars": 323245,
     "lang": "JavaScript",
-    "desc": "代理性能优化系统。针对 Claude Code、Codex、Opencode、Cursor 等工具的技能、直觉、记忆、安全性和“研究先行”开发。"
+    "desc": "Agent Harness 性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究先行开发。"
   },
   {
     "repo": "anthropics/skills",
-    "stars": 208172,
+    "stars": 208313,
     "lang": "Python",
     "desc": "客服代表技能的公共存储库"
   },
   {
     "repo": "Shubhamsaboo/awesome-llm-apps",
-    "stars": 148117,
+    "stars": 148162,
     "lang": "Python",
     "desc": "100 多个 AI 代理、代理技能和 RAG 应用——免费且开源。"
   },
   {
     "repo": "addyosmani/agent-skills",
-    "stars": 124805,
+    "stars": 124876,
     "lang": "JavaScript",
     "desc": "适用于 AI 编码代理的生产级工程技能。"
   },
   {
     "repo": "mvanhorn/last30days-skill",
-    "stars": 84528,
+    "stars": 84668,
     "lang": "Python",
     "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
   },
   {
     "repo": "tt-a1i/archify",
-    "stars": 110466,
+    "stars": 110737,
     "lang": "JavaScript",
-    "desc": "将任何想法、计划或代码库转化为交互式图表或一页式答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的代理技能。"
+    "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
   },
   {
     "repo": "coreyhaines31/marketingskills",
-    "stars": 66381,
+    "stars": 66470,
     "lang": "JavaScript",
     "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
   },
   {
     "repo": "blader/humanizer",
-    "stars": 80822,
+    "stars": 81015,
     "lang": "Python",
-    "desc": "可从文本中去除 AI 生成写作迹象的客服代表技能"
+    "desc": "可从文本中去除 AI 生成写作痕迹的代理技能"
   }
 ];
