@@ -120,24 +120,10 @@ export const seedPosts = [
 export const news = [
   {
     "date": "2026-12-16",
-    "title": "百度文心智能体平台宣布 12 月 31 日停运，插件、工作流等将无法使用",
-    "desc": "IT之家 12 月 16 日消息，百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用，用户如有需要请提前…",
+    "title": "17999 元联想 AI 主机 P7(技术预览版)开售：此芯 P1 SoC + 后摩 M50 dNPU",
+    "desc": "IT之家 12 月 16 日消息，联想 AI 主机 P7 今日在联想官网首发上市，配备 80GB 内存、1TB PCle 4.O SSD，售价 17999 元。联想 AI 主机 P7 采用异构设计，搭载此芯 P1 12 …",
     "source": "IT之家",
-    "url": "https://www.ithome.com/1/042/616.htm"
-  },
-  {
-    "date": "2026-12-16",
-    "title": "重掌英伟达后第二次出席大型科技展会，曝黄仁勋明年 1 月将现身 CES 2027",
-    "desc": "IT之家 12 月 16 日消息，科技媒体 The Information 昨日（12 月 15 日）发布博文，报道称英伟达首席执行官黄仁勋计划以特别嘉宾身份，于明年 1 月出席在美国拉斯维加斯举行的 CES 2027，…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/042/619.htm"
-  },
-  {
-    "date": "2026-12-16",
-    "title": "字节跳动 CEO 梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%",
-    "desc": "IT之家 12 月 16 日消息，在 2026 火山引擎 FORCE 原动力大会上，字节跳动 CEO 梁汝波谈及视频生成模型占用算力的规模。梁汝波表示，视频生成模型与语言模型的架构不同，Seedance 生成视频不需要高…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/042/620.htm"
+    "url": "https://www.ithome.com/1/042/945.htm"
   },
   {
     "date": "2026-12-15",
@@ -195,14 +181,14 @@ export const models = [
     "vendor": "Google",
     "name": "Lyria 4",
     "date": "2026-12-16",
-    "desc": "完整版歌曲价格为 $0，上下文 1049k。",
+    "desc": "完整版歌曲的价格为 $0，上下文 1049k。",
     "url": "https://openrouter.ai/google/lyria-4"
   },
   {
     "vendor": "MagicPath",
     "name": "Juice 1",
     "date": "2026-12-16",
-    "desc": "Juice 1是MagicPath的一款设计模型，上下文 32k。",
+    "desc": "Juice 1是MagicPath的一个设计模型，上下文 32k。",
     "url": "https://openrouter.ai/juice/juice-1"
   },
   {
@@ -251,15 +237,15 @@ export const models = [
     "vendor": "Google",
     "name": "Nano Banana 3",
     "date": "2026-12-09",
-    "desc": "Nano Banana 3（Gemini Nano Banana 3）是 Google 的图像生成和编辑模型，是 Nano Banana 2 的继任者，上下文 131k。",
+    "desc": "Nano Banana 3（Gemini Nano Banana 3）是谷歌的图像生成和编辑模型，是 Nano Banana 2 的继任者，上下文 131k。",
     "url": "https://openrouter.ai/google/gemini-nano-banana-3"
   },
   {
     "vendor": "Meta",
-    "name": "Muse Ember 1.1 (free)",
+    "name": "Muse Ember 1.1",
     "date": "2026-12-08",
     "desc": "Muse Ember 1，上下文 1049k。",
-    "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
+    "url": "https://openrouter.ai/meta/muse-ember-1.1"
   }
 ];
 
@@ -268,70 +254,70 @@ export const trending = [
     "repo": "BitterSecurity/Decepticon",
     "lang": "Python",
     "today": 1685,
-    "stars": 16398,
+    "stars": 16963,
     "desc": "用于红队的自主黑客代理"
   },
   {
     "repo": "heygen-com/hyperframes",
     "lang": "TypeScript",
     "today": 3193,
-    "stars": 107042,
-    "desc": "开源 AI 视频编辑器：使用 Claude Code、Codex 或免费的 Studio 应用编辑您自己的视频片段，或创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。"
+    "stars": 107598,
+    "desc": "开源 AI 视频编辑器：编辑您自己的视频片段，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。"
   },
   {
     "repo": "NousResearch/hermes-agent",
     "lang": "Python",
     "today": 672,
-    "stars": 273110,
+    "stars": 273290,
     "desc": "与您共同成长的代理商"
   },
   {
     "repo": "horizon-rust/horizon",
     "lang": "Rust",
     "today": 1216,
-    "stars": 14122,
+    "stars": 14366,
     "desc": "用 Rust 重写的 Minecraft 26.3。"
   },
   {
     "repo": "twobirdsfly/Hentai-Park",
     "lang": "TypeScript",
     "today": 2654,
-    "stars": 17609,
+    "stars": 18089,
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
   },
   {
     "repo": "obra/superpowers",
     "lang": "Shell",
     "today": 588,
-    "stars": 338629,
-    "desc": "一个行之有效的代理技能框架和软件开发方法。"
+    "stars": 338843,
+    "desc": "行之有效的代理技能框架和软件开发方法。"
   },
   {
     "repo": "mksglu/context-mode",
     "lang": "JavaScript",
     "today": 968,
-    "stars": 41316,
-    "desc": "免费的本地插件，可将工具输出排除在您的编码代理的上下文窗口之外。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。"
+    "stars": 41498,
+    "desc": "免费的本地插件，可将工具输出内容排除在您的编码代理上下文窗口之外。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。"
   },
   {
     "repo": "shiyu-coder/Kronos",
     "lang": "Python",
     "today": 76,
-    "stars": 49507,
+    "stars": 49602,
     "desc": "Kronos：金融市场语言的基础模型"
   },
   {
     "repo": "mattpocock/skills",
     "lang": "Shell",
     "today": 953,
-    "stars": 348481,
+    "stars": 348838,
     "desc": "真正工程师的技能。直接来自我的.agents目录。"
   },
   {
     "repo": "danieldaeschle/rusty-teams",
     "lang": "Rust",
     "today": 621,
-    "stars": 1964,
+    "stars": 2145,
     "desc": "一款快速的本地 Microsoft Teams 聊天客户端。"
   }
 ];
@@ -339,61 +325,61 @@ export const trending = [
 export const agentFrameworks = [
   {
     "repo": "anomalyco/opencode",
-    "stars": 233382,
+    "stars": 233441,
     "lang": "Rust",
     "desc": "开源编码代理。"
   },
   {
     "repo": "anthropics/claude-code",
-    "stars": 159410,
+    "stars": 159438,
     "lang": "TypeScript",
-    "desc": "Claude Code是一款智能编码工具，运行在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理Git工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+    "desc": "Claude Code 是一款智能编码工具，它存在于您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理 Git 工作流程来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
   },
   {
     "repo": "Significant-Gravitas/AutoGPT",
-    "stars": 188532,
+    "stars": 188533,
     "lang": "Python",
     "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
   },
   {
     "repo": "openai/codex",
-    "stars": 138688,
+    "stars": 138746,
     "lang": "Rust",
     "desc": "在您的终端中运行的编码代理"
   },
   {
     "repo": "google-gemini/gemini-cli",
-    "stars": 110015,
+    "stars": 110022,
     "lang": "TypeScript",
-    "desc": "一款开源人工智能代理，将Gemini的强大功能直接带入您的终端。"
+    "desc": "一款开源人工智能代理，将 Gemini 的强大功能直接带入您的终端。"
   },
   {
     "repo": "FoundationAgents/MetaGPT",
-    "stars": 71765,
+    "stars": 71768,
     "lang": "Python",
     "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
   },
   {
     "repo": "microsoft/autogen",
-    "stars": 61998,
+    "stars": 62002,
     "lang": "Python",
-    "desc": "用于自主式人工智能的编程框架"
+    "desc": "用于自主人工智能的编程框架"
   },
   {
     "repo": "crewAIInc/crewAI",
-    "stars": 61926,
+    "stars": 61940,
     "lang": "Python",
-    "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI使代理能够无缝协作，共同应对复杂任务。"
+    "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
   },
   {
     "repo": "HKUDS/nanobot",
-    "stars": 50778,
+    "stars": 50786,
     "lang": "Python",
     "desc": "您的轻量级开源个人代理。"
   },
   {
     "repo": "openai/openai-agents-python",
-    "stars": 31284,
+    "stars": 31292,
     "lang": "Python",
     "desc": "一个轻量级、功能强大的多智能体工作流框架"
   }
@@ -402,61 +388,61 @@ export const agentFrameworks = [
 export const skills = [
   {
     "repo": "obra/superpowers",
-    "stars": 338630,
+    "stars": 338845,
     "lang": "Shell",
-    "desc": "一个行之有效的代理技能框架和软件开发方法。"
+    "desc": "行之有效的代理技能框架和软件开发方法。"
   },
   {
     "repo": "mattpocock/skills",
-    "stars": 348484,
+    "stars": 348839,
     "lang": "Shell",
     "desc": "真正工程师的技能。直接来自我的.agents目录。"
   },
   {
     "repo": "affaan-m/ECC",
-    "stars": 323566,
+    "stars": 323687,
     "lang": "JavaScript",
-    "desc": "代理性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。"
+    "desc": "Agent Harness 性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究先行开发。"
   },
   {
     "repo": "anthropics/skills",
-    "stars": 208481,
+    "stars": 208560,
     "lang": "Python",
     "desc": "客服代表技能的公开存储库"
   },
   {
     "repo": "Shubhamsaboo/awesome-llm-apps",
-    "stars": 148196,
+    "stars": 148230,
     "lang": "Python",
     "desc": "100 多个 AI 代理、代理技能和 RAG 应用 - 免费且开源。"
   },
   {
     "repo": "addyosmani/agent-skills",
-    "stars": 125059,
+    "stars": 125145,
     "lang": "JavaScript",
     "desc": "适用于 AI 编码代理的生产级工程技能。"
   },
   {
     "repo": "mvanhorn/last30days-skill",
-    "stars": 84819,
+    "stars": 84905,
     "lang": "Python",
     "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
   },
   {
     "repo": "tt-a1i/archify",
-    "stars": 111057,
+    "stars": 111201,
     "lang": "JavaScript",
     "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
   },
   {
     "repo": "coreyhaines31/marketingskills",
-    "stars": 66581,
+    "stars": 66629,
     "lang": "JavaScript",
     "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
   },
   {
     "repo": "blader/humanizer",
-    "stars": 81169,
+    "stars": 81260,
     "lang": "Python",
     "desc": "可从文本中去除 AI 生成写作迹象的客服代表技能"
   }
