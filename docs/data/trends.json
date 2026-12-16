@@ -1,21 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T00:30:07.121Z",
+    "generatedAt": "2026-12-16T00:30:05.104Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
-      "start": "20261208",
-      "end": "20261215"
+      "start": "20261209",
+      "end": "20261216"
     },
-    "totalItems": 929,
-    "aiItems": 883
+    "totalItems": 870,
+    "aiItems": 827
   },
   "days": [
-    {
-      "date": "20261208",
-      "total": 128,
-      "ai": 125
-    },
     {
       "date": "20261209",
       "total": 170,
@@ -43,53 +38,54 @@
     },
     {
       "date": "20261215",
-      "total": 71,
-      "ai": 71
+      "total": 109,
+      "ai": 109
+    },
+    {
+      "date": "20261216",
+      "total": 31,
+      "ai": 31
     }
   ],
   "topKeywords": [
     {
       "kw": "silent failure",
-      "count": 61
+      "count": 56
     },
     {
       "kw": "agent reliability",
-      "count": 58
+      "count": 54
     },
     {
       "kw": "ai video generation",
-      "count": 45
+      "count": 48
     },
     {
       "kw": "negative control",
-      "count": 42
+      "count": 40
     },
     {
       "kw": "collaboration request",
-      "count": 34
+      "count": 35
     },
     {
       "kw": "data integrity",
-      "count": 34
+      "count": 30
     },
     {
       "kw": "idempotency",
-      "count": 32
+      "count": 29
     },
     {
       "kw": "workflow optimization",
-      "count": 28
+      "count": 29
     },
     {
-      "kw": "prompt engineering",
-      "count": 26
-    },
-    {
-      "kw": "mcp",
+      "kw": "ai agents",
       "count": 25
     },
     {
-      "kw": "observability",
+      "kw": "prompt engineering",
       "count": 25
     },
     {
@@ -97,62 +93,66 @@
       "count": 24
     },
     {
-      "kw": "ai agents",
-      "count": 24
+      "kw": "comfyui",
+      "count": 22
+    },
+    {
+      "kw": "mcp",
+      "count": 22
+    },
+    {
+      "kw": "observability",
+      "count": 22
     },
     {
       "kw": "acceptance criteria",
-      "count": 23
-    },
-    {
-      "kw": "comfyui",
-      "count": 23
+      "count": 21
     },
     {
       "kw": "quality control",
-      "count": 23
-    },
-    {
-      "kw": "quality assurance",
       "count": 21
     },
     {
       "kw": "false green",
-      "count": 20
+      "count": 19
+    },
+    {
+      "kw": "video generation",
+      "count": 18
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 802
+      "count": 749
     },
     {
       "name": "AI",
-      "count": 631
+      "count": 592
     },
     {
       "name": "software engineering",
-      "count": 236
+      "count": 216
     },
     {
       "name": "media",
-      "count": 63
+      "count": 60
     },
     {
       "name": "software-engineering",
-      "count": 44
-    },
-    {
-      "name": "finance",
-      "count": 40
+      "count": 41
     },
     {
       "name": "gaming",
-      "count": 39
+      "count": 36
+    },
+    {
+      "name": "finance",
+      "count": 36
     },
     {
       "name": "business",
-      "count": 30
+      "count": 33
     }
   ]
 }
