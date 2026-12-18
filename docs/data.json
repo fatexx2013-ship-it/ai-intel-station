@@ -6,31 +6,31 @@
   "news": [
     {
       "date": "2026-12-18",
-      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
-      "desc": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司，增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。IT之家注：…",
+      "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
+      "desc": "IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激…",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/801.htm"
+      "url": "https://www.ithome.com/1/044/332.htm"
     },
     {
       "date": "2026-12-18",
-      "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
-      "desc": "“IT早报”时间，大家好，现在是 2026 年 12 月 18 日星期五，今天的重要科技资讯有：1. 苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期苹果更新 Apple 账户规则…",
+      "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
+      "desc": "IT之家 12 月 18 日消息，12 月 18 日，第二届地平线技术生态大会 (Horizon Together 2026) 在深圳开幕。大会上，地平线创始人兼 CEO 余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，…",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/803.htm"
+      "url": "https://www.ithome.com/1/044/338.htm"
     },
     {
       "date": "2026-12-18",
-      "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
-      "desc": "IT之家 12 月 18 日消息，谷歌宣布，将为学校和家长提供更多管理学生 AI 功能的权限，允许他们选择关闭 Google 搜索中的 AI Overview、AI Mode 等功能。作为参考，谷歌此前要求“学校如果希望…",
+      "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+      "desc": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92% 的欧洲受访者认为应主动放缓 AI 发…",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/805.htm"
+      "url": "https://www.ithome.com/1/044/340.htm"
     },
     {
       "date": "2026-12-18",
-      "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
-      "desc": "IT之家 12 月 18 日消息，据彭博社今天（18 日）凌晨报道，为打消外界对斥资近 130 亿美元（IT之家注：现汇率约合 872.55 亿元人民币）收购 Hugging Face 的疑虑，英伟达承诺将维持后者的中立…",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/806.htm"
+      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+      "desc": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7…",
+      "source": "阮一峰周刊",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html"
     },
     {
       "date": "2026-12-17",
@@ -87,21 +87,21 @@
       "vendor": "Mistral",
       "name": "Mistral 5 Nano",
       "date": "2026-12-17",
-      "desc": "Mistral 5 Nano（又名 NemoChonk）是 Mistral AI 推出的前沿多模态（文本和图像输入）模型，专为推理、编码和低延迟的代理工作负载而打造，上下文 1049k。",
+      "desc": "Mistral 5 Nano（又名 NemoChonk）是 Mistral AI 推出的前沿多模态（文本和图像输入）模型，专为推理、编码和低延迟代理工作负载而打造，上下文 1049k。",
       "url": "https://openrouter.ai/mistralai/mistral-5-nano"
     },
     {
       "vendor": "Google",
       "name": "Lyria 4",
       "date": "2026-12-16",
-      "desc": "完整歌曲的价格为 $0，上下文 1049k。",
+      "desc": "完整版歌曲价格为 $0，上下文 1049k。",
       "url": "https://openrouter.ai/google/lyria-4"
     },
     {
       "vendor": "MagicPath",
       "name": "Juice 1",
       "date": "2026-12-16",
-      "desc": "Juice 1是MagicPath的一个设计模型，上下文 32k。",
+      "desc": "Juice 1是MagicPath的一款设计模型，上下文 32k。",
       "url": "https://openrouter.ai/juice/juice-1"
     },
     {
@@ -126,6 +126,13 @@
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
     },
     {
+      "vendor": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+      "date": "2026-12-14",
+      "desc": "DeepSeek V4，上下文 1049k。",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee"
+    },
+    {
       "vendor": "OpenAI",
       "name": "GPT-6.3 Astra",
       "date": "2026-12-11",
@@ -138,145 +145,138 @@
       "date": "2026-12-11",
       "desc": "GPT-6，上下文 1050k。",
       "url": "https://openrouter.ai/openai/gpt-6.3-astra:batch"
-    },
-    {
-      "vendor": "Google",
-      "name": "Nano Banana 3",
-      "date": "2026-12-09",
-      "desc": "Nano Banana 3（Gemini Nano Banana 3）是 Google 的图像生成和编辑模型，是 Nano Banana 2 的升级版，上下文 131k。",
-      "url": "https://openrouter.ai/google/gemini-nano-banana-3"
     }
   ],
   "trending": [
     {
-      "repo": "openai/plugins",
-      "lang": "JavaScript",
-      "today": 1248,
-      "stars": 11222,
-      "desc": "OpenAI 插件"
-    },
-    {
       "repo": "mattpocock/skills",
       "lang": "Shell",
-      "today": 1347,
-      "stars": 350832,
+      "today": 1242,
+      "stars": 351692,
       "desc": "真正工程师的技能。直接来自我的.agents目录。"
     },
     {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "lang": "HTML",
-      "today": 1265,
-      "stars": 72493,
-      "desc": "从氛围编码到代理工程——实践出真知"
+      "repo": "Leonxlnx/cinetic",
+      "lang": "TypeScript",
+      "today": 768,
+      "stars": 3545,
+      "desc": "由您的编码代理执导，从代码中生成电影级发布影片和动态设计。"
+    },
+    {
+      "repo": "openai/plugins",
+      "lang": "JavaScript",
+      "today": 1117,
+      "stars": 11850,
+      "desc": "OpenAI 插件"
+    },
+    {
+      "repo": "php/php-src",
+      "lang": "C",
+      "today": 17,
+      "stars": 41954,
+      "desc": "PHP 解释器"
     },
     {
       "repo": "google-gemini/gemini-skills",
       "lang": "Python",
-      "today": 265,
-      "stars": 5940,
+      "today": 711,
+      "stars": 6416,
       "desc": "适用于 Gemini API、SDK 和模型/代理交互的技能"
-    },
-    {
-      "repo": "danieldaeschle/rusty-teams",
-      "lang": "Rust",
-      "today": 670,
-      "stars": 3055,
-      "desc": "一款快速的本地 Microsoft Teams 聊天客户端。"
-    },
-    {
-      "repo": "gofiber/fiber",
-      "lang": "Go",
-      "today": 385,
-      "stars": 40969,
-      "desc": "⚡️ 以 Express 为灵感的 Web 框架，使用 Go 编写"
     },
     {
       "repo": "commaai/openpilot",
       "lang": "Python",
-      "today": 218,
-      "stars": 65313,
-      "desc": "openpilot是一款机器人操作系统。目前，它为300多款受支持的车型升级了驾驶员辅助系统。"
+      "today": 715,
+      "stars": 65690,
+      "desc": "openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶辅助系统。"
     },
     {
-      "repo": "aquasecurity/trivy",
-      "lang": "Go",
-      "today": 369,
-      "stars": 40804,
-      "desc": "在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、密钥、SBOM"
+      "repo": "shanraisshan/claude-code-best-practice",
+      "lang": "HTML",
+      "today": 1179,
+      "stars": 73207,
+      "desc": "从氛围编码到代理工程——实践出真知，让Claude臻于完美"
     },
     {
-      "repo": "Zaneris/passenger",
-      "lang": "C#",
-      "today": 386,
-      "stars": 2151,
-      "desc": "一款适用于 Windows、macOS 和 Linux 的免费开源 IDE，支持 C# 和 .NET：单步后退调试、热重载、CPU 和内存性能分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器，以及您的 AI 编程代理可使用的工具。"
+      "repo": "obra/superpowers",
+      "lang": "Shell",
+      "today": 715,
+      "stars": 340227,
+      "desc": "一个行之有效的代理技能框架和软件开发方法。"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "lang": "Python",
-      "today": 1419,
-      "stars": 19164,
-      "desc": "用于红队的自主黑客代理"
+      "repo": "unitycatalog/unitycatalog",
+      "lang": "Java",
+      "today": 137,
+      "stars": 3844,
+      "desc": "面向数据和人工智能的开放式多模态目录"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "lang": "Rust",
+      "today": 16,
+      "stars": 10347,
+      "desc": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。"
     }
   ],
   "agentFrameworks": [
     {
       "repo": "anomalyco/opencode",
-      "stars": 233912,
+      "stars": 234126,
       "lang": "Rust",
       "desc": "开源编码代理。"
     },
     {
       "repo": "anthropics/claude-code",
-      "stars": 159531,
+      "stars": 159580,
       "lang": "TypeScript",
-      "desc": "Claude Code 是一款智能编码工具，运行在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理 Git 工作流程来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+      "desc": "Claude Code 是一款智能编码工具，运行在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码以及处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
     },
     {
       "repo": "Significant-Gravitas/AutoGPT",
-      "stars": 188583,
+      "stars": 188604,
       "lang": "Python",
       "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
     },
     {
       "repo": "openai/codex",
-      "stars": 138947,
+      "stars": 139049,
       "lang": "Rust",
       "desc": "在您的终端中运行的编码代理"
     },
     {
       "repo": "google-gemini/gemini-cli",
-      "stars": 110043,
+      "stars": 110057,
       "lang": "TypeScript",
       "desc": "一款开源人工智能代理，将Gemini的强大功能直接带入您的终端。"
     },
     {
       "repo": "FoundationAgents/MetaGPT",
-      "stars": 71783,
+      "stars": 71791,
       "lang": "Python",
-      "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
+      "desc": "🌟多智能体框架：首家人工智能软件公司，迈向自然语言编程"
     },
     {
       "repo": "microsoft/autogen",
-      "stars": 62006,
+      "stars": 62007,
       "lang": "Python",
       "desc": "用于自主人工智能的编程框架"
     },
     {
       "repo": "crewAIInc/crewAI",
-      "stars": 61998,
+      "stars": 62017,
       "lang": "Python",
-      "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI使代理能够无缝协作，应对复杂任务。"
+      "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
     },
     {
       "repo": "HKUDS/nanobot",
-      "stars": 50835,
+      "stars": 50854,
       "lang": "Python",
       "desc": "您的轻量级开源个人代理。"
     },
     {
       "repo": "openai/openai-agents-python",
-      "stars": 31329,
+      "stars": 31353,
       "lang": "Python",
       "desc": "一个轻量级、功能强大的多智能体工作流框架"
     }
@@ -284,63 +284,63 @@
   "skills": [
     {
       "repo": "obra/superpowers",
-      "stars": 339776,
+      "stars": 340227,
       "lang": "Shell",
       "desc": "一个行之有效的代理技能框架和软件开发方法。"
     },
     {
       "repo": "mattpocock/skills",
-      "stars": 350833,
+      "stars": 351692,
       "lang": "Shell",
       "desc": "真正工程师的技能。直接来自我的.agents目录。"
     },
     {
       "repo": "affaan-m/ECC",
-      "stars": 324374,
+      "stars": 324614,
       "lang": "JavaScript",
-      "desc": "代理性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。"
+      "desc": "代理性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究先行开发。"
     },
     {
       "repo": "anthropics/skills",
-      "stars": 209076,
+      "stars": 209294,
       "lang": "Python",
       "desc": "客服代表技能的公共存储库"
     },
     {
       "repo": "Shubhamsaboo/awesome-llm-apps",
-      "stars": 148365,
+      "stars": 148467,
       "lang": "Python",
       "desc": "100 多个 AI 代理、代理技能和 RAG 应用 - 免费且开源。"
     },
     {
       "repo": "addyosmani/agent-skills",
-      "stars": 125491,
+      "stars": 125589,
       "lang": "JavaScript",
       "desc": "适用于 AI 编码代理的生产级工程技能。"
     },
     {
       "repo": "mvanhorn/last30days-skill",
-      "stars": 85372,
+      "stars": 85564,
       "lang": "Python",
       "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
     },
     {
       "repo": "tt-a1i/archify",
-      "stars": 111869,
+      "stars": 112078,
       "lang": "JavaScript",
       "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "stars": 66913,
+      "stars": 67011,
       "lang": "JavaScript",
-      "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
+      "desc": "适用于 Claude Code 和 AI 代理的营销技能。CRO、文案撰写、SEO、分析和增长工程。"
     },
     {
       "repo": "blader/humanizer",
-      "stars": 81846,
+      "stars": 82071,
       "lang": "Python",
-      "desc": "可从文本中去除 AI 生成写作痕迹的客服代表技能"
+      "desc": "可从文本中去除 AI 生成写作迹象的客服代表技能"
     }
   ],
   "boards": [
