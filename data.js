@@ -1,11 +1,11 @@
-// AI 情报站 — 数据文件（由 scripts/update-data.mjs 自动生成于 2026-12-17）
+// AI 情报站 — 数据文件（由 scripts/update-data.mjs 自动生成于 2026-12-18）
 // news: AI 新闻（中文 RSS：机器之心/量子位/IT之家）
 // models: OpenRouter 最新上架模型（描述已汉化）
 // trending: GitHub 今日热门（含总星数，描述已汉化）
 // agentFrameworks / skills: 固定榜单，自动刷新星数（描述已汉化）
 
 export const meta = {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "note": "所有条目均附真实出处；描述与外文内容已自动汉化。星标数据来自 GitHub API，模型数据来自 OpenRouter 公开接口，新闻来自中文科技媒体 RSS。"
 };
 
@@ -119,60 +119,67 @@ export const seedPosts = [
 
 export const news = [
   {
-    "date": "2026-12-17",
-    "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息",
-    "desc": "IT之家 12 月 17 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力。而随着使用人数的增多，越来越多的“玩法”也被挖掘了出来，例如通过分析声音或动作轨迹判断用户写…",
+    "date": "2026-12-18",
+    "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+    "desc": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司，增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。IT之家注：…",
     "source": "IT之家",
-    "url": "https://www.ithome.com/1/043/767.htm"
+    "url": "https://www.ithome.com/1/043/801.htm"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+    "desc": "“IT早报”时间，大家好，现在是 2026 年 12 月 18 日星期五，今天的重要科技资讯有：1. 苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期苹果更新 Apple 账户规则…",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/043/803.htm"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
+    "desc": "IT之家 12 月 18 日消息，谷歌宣布，将为学校和家长提供更多管理学生 AI 功能的权限，允许他们选择关闭 Google 搜索中的 AI Overview、AI Mode 等功能。作为参考，谷歌此前要求“学校如果希望…",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/043/805.htm"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
+    "desc": "IT之家 12 月 18 日消息，据彭博社今天（18 日）凌晨报道，为打消外界对斥资近 130 亿美元（IT之家注：现汇率约合 872.55 亿元人民币）收购 Hugging Face 的疑虑，英伟达承诺将维持后者的中立…",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/043/806.htm"
   },
   {
     "date": "2026-12-17",
-    "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
-    "desc": "IT之家 12 月 17 日消息，据澎湃新闻报道，人工智能快速扩张对电力系统提出了新挑战：以美国为典型，制约因素来自电力供应能力不足，电力基础设施建设滞后于算力扩张，是“算在等电”。近日在《财经》年会“人工智能时代的能源…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/043/771.htm"
+    "title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "desc": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+    "source": "量子位",
+    "url": "https://www.qbitai.com/2026/12/517780.html"
   },
   {
     "date": "2026-12-17",
-    "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
-    "desc": "IT之家 12 月 17 日消息，网易《逆水寒》手游今日官宣，全新 DIY【拼豆】玩法即将上线。12 月 25 日新版本上线当天，即可免费获取佩饰「拼豆小笺」，开启拼豆玩法。从一颗颗豆子的颜色，到整幅图案的设计，再到最后…",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/043/772.htm"
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "desc": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+    "source": "量子位",
+    "url": "https://www.qbitai.com/2026/12/517786.html"
   },
   {
-    "date": "2026-12-16",
-    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-    "desc": "多场景交互AI硬件解决方案发布",
+    "date": "2026-12-17",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "desc": "国产算力生态迎来新变量",
     "source": "量子位",
-    "url": "https://www.qbitai.com/2026/12/517527.html"
+    "url": "https://www.qbitai.com/2026/12/517805.html"
   },
   {
-    "date": "2026-12-16",
-    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-    "desc": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+    "date": "2026-12-17",
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "desc": "24小时AI自主科研系统，完全开源",
     "source": "量子位",
-    "url": "https://www.qbitai.com/2026/12/517531.html"
+    "url": "https://www.qbitai.com/2026/12/517821.html"
   },
   {
-    "date": "2026-12-16",
-    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-    "desc": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+    "date": "2026-12-17",
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "desc": "跨本体跨任务零样本泛化",
     "source": "量子位",
-    "url": "https://www.qbitai.com/2026/12/517538.html"
-  },
-  {
-    "date": "2026-12-16",
-    "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-    "desc": "早4个月的RabbitVis：能拆122层，还省一半钱",
-    "source": "量子位",
-    "url": "https://www.qbitai.com/2026/12/517585.html"
-  },
-  {
-    "date": "2026-12-16",
-    "title": "李连杰，已经在用Seedance 2.6了！",
-    "desc": "用上了5年前的芯片",
-    "source": "量子位",
-    "url": "https://www.qbitai.com/2026/12/517567.html"
+    "url": "https://www.qbitai.com/2026/12/517829.html"
   },
   {
     "date": "2026-12-11",
@@ -180,36 +187,43 @@ export const news = [
     "desc": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干…",
     "source": "阮一峰周刊",
     "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-    "desc": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，…",
-    "source": "阮一峰周刊",
-    "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html"
   }
 ];
 
 export const models = [
   {
+    "vendor": "Mistral",
+    "name": "Mistral 5 Flash",
+    "date": "2026-12-17",
+    "desc": "Mistral 5 Flash（又名 NemoChonk）是 Mistral AI 推出的前沿多模态（文本和图像输入）模型，专为推理、编码和代理工作负载而打造，上下文 1049k。",
+    "url": "https://openrouter.ai/mistralai/mistral-5-flash"
+  },
+  {
+    "vendor": "Mistral",
+    "name": "Mistral 5 Nano",
+    "date": "2026-12-17",
+    "desc": "Mistral 5 Nano（又名 NemoChonk）是 Mistral AI 推出的前沿多模态（文本和图像输入）模型，专为推理、编码和低延迟的代理工作负载而打造，上下文 1049k。",
+    "url": "https://openrouter.ai/mistralai/mistral-5-nano"
+  },
+  {
     "vendor": "Google",
     "name": "Lyria 4",
     "date": "2026-12-16",
-    "desc": "完整版歌曲价格为 $0，上下文 1049k。",
+    "desc": "完整歌曲的价格为 $0，上下文 1049k。",
     "url": "https://openrouter.ai/google/lyria-4"
   },
   {
     "vendor": "MagicPath",
     "name": "Juice 1",
     "date": "2026-12-16",
-    "desc": "Juice 1 是 MagicPath 的设计模型，上下文 32k。",
+    "desc": "Juice 1是MagicPath的一个设计模型，上下文 32k。",
     "url": "https://openrouter.ai/juice/juice-1"
   },
   {
     "vendor": "ScaleDown",
     "name": "Toolcall Fast (free)",
     "date": "2026-12-16",
-    "desc": "Toolcall-Fast 与 ScaleDown Toolcall 使用相同的受限解码模型 (CDM)，输入上限为 10 万个 token，因此响应延迟更低，上下文 100k。",
+    "desc": "Toolcall-Fast 与 ScaleDown Toolcall 采用相同的约束解码模型 (CDM)，输入上限为 10 万个 token，因此响应延迟更低。，上下文 100k。",
     "url": "https://openrouter.ai/scaledown/toolcall-fast:free"
   },
   {
@@ -244,22 +258,8 @@ export const models = [
     "vendor": "Google",
     "name": "Nano Banana 3",
     "date": "2026-12-09",
-    "desc": "Nano Banana 3（Gemini Nano Banana 3）是 Google 的图像生成和编辑模型，是 Nano Banana 2 的继任者，上下文 131k。",
+    "desc": "Nano Banana 3（Gemini Nano Banana 3）是 Google 的图像生成和编辑模型，是 Nano Banana 2 的升级版，上下文 131k。",
     "url": "https://openrouter.ai/google/gemini-nano-banana-3"
-  },
-  {
-    "vendor": "Meta",
-    "name": "Muse Ember 1.1",
-    "date": "2026-12-08",
-    "desc": "Muse Ember 1，上下文 1049k。",
-    "url": "https://openrouter.ai/meta/muse-ember-1.1"
-  },
-  {
-    "vendor": "Qwen",
-    "name": "Qwen4 35B A3B",
-    "date": "2026-12-04",
-    "desc": "Qwen4-35B-A3B 是阿里巴巴 Qwen 团队推出的开放权重多模态模型，与 Qwen4 Max 采用相同的架构。，上下文 1049k。",
-    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
   }
 ];
 
@@ -267,71 +267,71 @@ export const trending = [
   {
     "repo": "openai/plugins",
     "lang": "JavaScript",
-    "today": 1238,
-    "stars": 10898,
+    "today": 1248,
+    "stars": 11222,
     "desc": "OpenAI 插件"
   },
   {
     "repo": "mattpocock/skills",
     "lang": "Shell",
-    "today": 1341,
-    "stars": 350483,
+    "today": 1347,
+    "stars": 350832,
     "desc": "真正工程师的技能。直接来自我的.agents目录。"
   },
   {
     "repo": "shanraisshan/claude-code-best-practice",
     "lang": "HTML",
-    "today": 1270,
-    "stars": 72113,
-    "desc": "从氛围编码到代理工程——实践出真知，让Claude臻于完美"
+    "today": 1265,
+    "stars": 72493,
+    "desc": "从氛围编码到代理工程——实践出真知"
   },
   {
     "repo": "google-gemini/gemini-skills",
     "lang": "Python",
-    "today": 242,
-    "stars": 5763,
+    "today": 265,
+    "stars": 5940,
     "desc": "适用于 Gemini API、SDK 和模型/代理交互的技能"
   },
   {
     "repo": "danieldaeschle/rusty-teams",
     "lang": "Rust",
-    "today": 669,
-    "stars": 2942,
+    "today": 670,
+    "stars": 3055,
     "desc": "一款快速的本地 Microsoft Teams 聊天客户端。"
   },
   {
     "repo": "gofiber/fiber",
     "lang": "Go",
-    "today": 388,
-    "stars": 40880,
-    "desc": "⚡️ 以 Express 为灵感的 Web 框架，使用 Go 语言编写"
+    "today": 385,
+    "stars": 40969,
+    "desc": "⚡️ 以 Express 为灵感的 Web 框架，使用 Go 编写"
   },
   {
     "repo": "commaai/openpilot",
     "lang": "Python",
-    "today": 264,
-    "stars": 65074,
-    "desc": "openpilot是一款机器人操作系统。目前，它为300多款受支持的车型升级了驾驶辅助系统。"
+    "today": 218,
+    "stars": 65313,
+    "desc": "openpilot是一款机器人操作系统。目前，它为300多款受支持的车型升级了驾驶员辅助系统。"
   },
   {
     "repo": "aquasecurity/trivy",
     "lang": "Go",
-    "today": 366,
-    "stars": 40710,
+    "today": 369,
+    "stars": 40804,
     "desc": "在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、密钥、SBOM"
   },
   {
     "repo": "Zaneris/passenger",
     "lang": "C#",
-    "today": 388,
-    "stars": 2078,
-    "desc": "一款基于 Avalonia 构建的开源 C# 和 .NET IDE，适用于 Windows、macOS 和 Linux：一个由 Roslyn 提供支持的编辑器、自带热重载功能的调试器、CPU 和内存性能分析器、用于 Avalonia 和 WPF 的 XAML 工具，以及一个用于编码代理的 MCP 服务器。"
+    "today": 386,
+    "stars": 2151,
+    "desc": "一款适用于 Windows、macOS 和 Linux 的免费开源 IDE，支持 C# 和 .NET：单步后退调试、热重载、CPU 和内存性能分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器，以及您的 AI 编程代理可使用的工具。"
   },
   {
     "repo": "BitterSecurity/Decepticon",
     "lang": "Python",
-    "today": 1432,
-    "stars": 18756,
+    "today": 1419,
+    "stars": 19164,
     "desc": "用于红队的自主黑客代理"
   }
 ];
@@ -339,125 +339,125 @@ export const trending = [
 export const agentFrameworks = [
   {
     "repo": "anomalyco/opencode",
-    "stars": 233788,
+    "stars": 233912,
     "lang": "Rust",
     "desc": "开源编码代理。"
   },
   {
     "repo": "anthropics/claude-code",
-    "stars": 159509,
+    "stars": 159531,
     "lang": "TypeScript",
-    "desc": "Claude Code 是一款智能编码工具，它驻留在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码以及处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+    "desc": "Claude Code 是一款智能编码工具，运行在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理 Git 工作流程来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
   },
   {
     "repo": "Significant-Gravitas/AutoGPT",
-    "stars": 188568,
+    "stars": 188583,
     "lang": "Python",
-    "desc": "AutoGPT 为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营工作。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
+    "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
   },
   {
     "repo": "openai/codex",
-    "stars": 138916,
+    "stars": 138947,
     "lang": "Rust",
     "desc": "在您的终端中运行的编码代理"
   },
   {
     "repo": "google-gemini/gemini-cli",
-    "stars": 110036,
+    "stars": 110043,
     "lang": "TypeScript",
-    "desc": "一款开源人工智能代理，将 Gemini 的强大功能直接带入您的终端。"
+    "desc": "一款开源人工智能代理，将Gemini的强大功能直接带入您的终端。"
   },
   {
     "repo": "FoundationAgents/MetaGPT",
-    "stars": 71780,
+    "stars": 71783,
     "lang": "Python",
     "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
   },
   {
     "repo": "microsoft/autogen",
-    "stars": 62002,
+    "stars": 62006,
     "lang": "Python",
-    "desc": "用于自主式人工智能的编程框架"
+    "desc": "用于自主人工智能的编程框架"
   },
   {
     "repo": "crewAIInc/crewAI",
-    "stars": 61989,
+    "stars": 61998,
     "lang": "Python",
-    "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
+    "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI使代理能够无缝协作，应对复杂任务。"
   },
   {
     "repo": "HKUDS/nanobot",
-    "stars": 50828,
+    "stars": 50835,
     "lang": "Python",
     "desc": "您的轻量级开源个人代理。"
   },
   {
     "repo": "openai/openai-agents-python",
-    "stars": 31323,
+    "stars": 31329,
     "lang": "Python",
-    "desc": "一个轻量级、功能强大的多代理工作流框架"
+    "desc": "一个轻量级、功能强大的多智能体工作流框架"
   }
 ];
 
 export const skills = [
   {
     "repo": "obra/superpowers",
-    "stars": 339569,
+    "stars": 339776,
     "lang": "Shell",
-    "desc": "行之有效的代理技能框架和软件开发方法。"
+    "desc": "一个行之有效的代理技能框架和软件开发方法。"
   },
   {
     "repo": "mattpocock/skills",
-    "stars": 350483,
+    "stars": 350833,
     "lang": "Shell",
     "desc": "真正工程师的技能。直接来自我的.agents目录。"
   },
   {
     "repo": "affaan-m/ECC",
-    "stars": 324217,
+    "stars": 324374,
     "lang": "JavaScript",
     "desc": "代理性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。"
   },
   {
     "repo": "anthropics/skills",
-    "stars": 208966,
+    "stars": 209076,
     "lang": "Python",
     "desc": "客服代表技能的公共存储库"
   },
   {
     "repo": "Shubhamsaboo/awesome-llm-apps",
-    "stars": 148349,
+    "stars": 148365,
     "lang": "Python",
     "desc": "100 多个 AI 代理、代理技能和 RAG 应用 - 免费且开源。"
   },
   {
     "repo": "addyosmani/agent-skills",
-    "stars": 125435,
+    "stars": 125491,
     "lang": "JavaScript",
     "desc": "适用于 AI 编码代理的生产级工程技能。"
   },
   {
     "repo": "mvanhorn/last30days-skill",
-    "stars": 85296,
+    "stars": 85372,
     "lang": "Python",
     "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
   },
   {
     "repo": "tt-a1i/archify",
-    "stars": 111768,
+    "stars": 111869,
     "lang": "JavaScript",
     "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
   },
   {
     "repo": "coreyhaines31/marketingskills",
-    "stars": 66852,
+    "stars": 66913,
     "lang": "JavaScript",
     "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
   },
   {
     "repo": "blader/humanizer",
-    "stars": 81748,
+    "stars": 81846,
     "lang": "Python",
-    "desc": "可从文本中去除 AI 生成写作迹象的客服代表技能"
+    "desc": "可从文本中去除 AI 生成写作痕迹的客服代表技能"
   }
 ];
