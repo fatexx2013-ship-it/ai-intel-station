@@ -1,21 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T00:30:05.378Z",
+    "generatedAt": "2026-12-19T00:30:05.793Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
-      "start": "20261211",
-      "end": "20261218"
+      "start": "20261212",
+      "end": "20261219"
     },
-    "totalItems": 718,
-    "aiItems": 673
+    "totalItems": 636,
+    "aiItems": 594
   },
   "days": [
-    {
-      "date": "20261211",
-      "total": 107,
-      "ai": 104
-    },
     {
       "date": "20261212",
       "total": 131,
@@ -45,63 +40,52 @@
       "date": "20261218",
       "total": 30,
       "ai": 28
+    },
+    {
+      "date": "20261219",
+      "total": 25,
+      "ai": 25
     }
   ],
   "topKeywords": [
     {
       "kw": "ai video generation",
-      "count": 45
+      "count": 41
     },
     {
       "kw": "silent failure",
-      "count": 44
+      "count": 40
     },
     {
       "kw": "agent reliability",
-      "count": 39
+      "count": 34
     },
     {
       "kw": "negative control",
       "count": 30
     },
     {
-      "kw": "ai agent",
-      "count": 28
-    },
-    {
       "kw": "idempotency",
       "count": 25
     },
     {
-      "kw": "workflow optimization",
-      "count": 25
-    },
-    {
-      "kw": "collaboration request",
+      "kw": "ai agent",
       "count": 23
     },
     {
+      "kw": "workflow optimization",
+      "count": 23
+    },
+    {
+      "kw": "collaboration request",
+      "count": 21
+    },
+    {
       "kw": "ai agents",
-      "count": 21
-    },
-    {
-      "kw": "data integrity",
-      "count": 21
-    },
-    {
-      "kw": "mcp",
-      "count": 21
-    },
-    {
-      "kw": "prompt engineering",
-      "count": 19
-    },
-    {
-      "kw": "human in the loop",
       "count": 18
     },
     {
-      "kw": "video generation",
+      "kw": "data integrity",
       "count": 18
     },
     {
@@ -113,46 +97,62 @@
       "count": 17
     },
     {
-      "kw": "character consistency",
-      "count": 16
+      "kw": "human in the loop",
+      "count": 17
+    },
+    {
+      "kw": "prompt engineering",
+      "count": 17
+    },
+    {
+      "kw": "video generation",
+      "count": 17
     },
     {
       "kw": "acceptance criteria",
-      "count": 14
+      "count": 16
+    },
+    {
+      "kw": "mcp",
+      "count": 16
+    },
+    {
+      "kw": "character consistency",
+      "count": 15
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 601
+      "count": 522
     },
     {
       "name": "AI",
-      "count": 483
+      "count": 429
     },
     {
       "name": "software engineering",
-      "count": 142
+      "count": 119
     },
     {
       "name": "media",
-      "count": 53
+      "count": 47
     },
     {
       "name": "business",
-      "count": 37
-    },
-    {
-      "name": "software-engineering",
-      "count": 28
+      "count": 34
     },
     {
       "name": "finance",
-      "count": 28
+      "count": 25
     },
     {
       "name": "software",
-      "count": 26
+      "count": 24
+    },
+    {
+      "name": "software-engineering",
+      "count": 24
     }
   ]
 }
