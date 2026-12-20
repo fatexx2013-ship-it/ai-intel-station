@@ -1,21 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T00:30:05.793Z",
+    "generatedAt": "2026-12-20T00:30:05.642Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
-      "start": "20261212",
-      "end": "20261219"
+      "start": "20261213",
+      "end": "20261220"
     },
-    "totalItems": 636,
-    "aiItems": 594
+    "totalItems": 671,
+    "aiItems": 651
   },
   "days": [
-    {
-      "date": "20261212",
-      "total": 131,
-      "ai": 108
-    },
     {
       "date": "20261213",
       "total": 100,
@@ -43,116 +38,121 @@
     },
     {
       "date": "20261219",
-      "total": 25,
-      "ai": 25
+      "total": 131,
+      "ai": 130
+    },
+    {
+      "date": "20261220",
+      "total": 60,
+      "ai": 60
     }
   ],
   "topKeywords": [
+    {
+      "kw": "silent failure",
+      "count": 42
+    },
     {
       "kw": "ai video generation",
       "count": 41
     },
     {
-      "kw": "silent failure",
-      "count": 40
-    },
-    {
       "kw": "agent reliability",
-      "count": 34
+      "count": 37
     },
     {
       "kw": "negative control",
-      "count": 30
+      "count": 36
     },
     {
       "kw": "idempotency",
-      "count": 25
-    },
-    {
-      "kw": "ai agent",
-      "count": 23
-    },
-    {
-      "kw": "workflow optimization",
-      "count": 23
-    },
-    {
-      "kw": "collaboration request",
-      "count": 21
-    },
-    {
-      "kw": "ai agents",
-      "count": 18
+      "count": 24
     },
     {
       "kw": "data integrity",
-      "count": 18
+      "count": 23
     },
     {
-      "kw": "agent memory",
-      "count": 17
+      "kw": "ai agent",
+      "count": 22
     },
     {
-      "kw": "comfyui",
-      "count": 17
-    },
-    {
-      "kw": "human in the loop",
-      "count": 17
-    },
-    {
-      "kw": "prompt engineering",
-      "count": 17
-    },
-    {
-      "kw": "video generation",
-      "count": 17
+      "kw": "workflow optimization",
+      "count": 21
     },
     {
       "kw": "acceptance criteria",
+      "count": 20
+    },
+    {
+      "kw": "collaboration request",
+      "count": 20
+    },
+    {
+      "kw": "human in the loop",
+      "count": 20
+    },
+    {
+      "kw": "ai agents",
+      "count": 19
+    },
+    {
+      "kw": "comfyui",
+      "count": 19
+    },
+    {
+      "kw": "agent memory",
+      "count": 18
+    },
+    {
+      "kw": "false green",
+      "count": 18
+    },
+    {
+      "kw": "prompt engineering",
+      "count": 18
+    },
+    {
+      "kw": "video generation",
       "count": 16
     },
     {
-      "kw": "mcp",
-      "count": 16
-    },
-    {
-      "kw": "character consistency",
+      "kw": "bayhack",
       "count": 15
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 522
+      "count": 567
     },
     {
       "name": "AI",
-      "count": 429
+      "count": 463
     },
     {
       "name": "software engineering",
-      "count": 119
+      "count": 146
     },
     {
       "name": "media",
-      "count": 47
-    },
-    {
-      "name": "business",
-      "count": 34
-    },
-    {
-      "name": "finance",
-      "count": 25
-    },
-    {
-      "name": "software",
-      "count": 24
+      "count": 44
     },
     {
       "name": "software-engineering",
-      "count": 24
+      "count": 37
+    },
+    {
+      "name": "business",
+      "count": 28
+    },
+    {
+      "name": "software",
+      "count": 26
+    },
+    {
+      "name": "security",
+      "count": 20
     }
   ]
 }
