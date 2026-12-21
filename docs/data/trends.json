@@ -1,21 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T00:30:05.642Z",
+    "generatedAt": "2026-12-21T00:30:05.235Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
-      "start": "20261213",
-      "end": "20261220"
+      "start": "20261215",
+      "end": "20261221"
     },
-    "totalItems": 671,
-    "aiItems": 651
+    "totalItems": 678,
+    "aiItems": 666
   },
   "days": [
-    {
-      "date": "20261213",
-      "total": 100,
-      "ai": 88
-    },
     {
       "date": "20261215",
       "total": 109,
@@ -43,116 +38,121 @@
     },
     {
       "date": "20261220",
-      "total": 60,
-      "ai": 60
+      "total": 110,
+      "ai": 106
+    },
+    {
+      "date": "20261221",
+      "total": 57,
+      "ai": 57
     }
   ],
   "topKeywords": [
     {
       "kw": "silent failure",
-      "count": 42
-    },
-    {
-      "kw": "ai video generation",
-      "count": 41
-    },
-    {
-      "kw": "agent reliability",
-      "count": 37
+      "count": 40
     },
     {
       "kw": "negative control",
-      "count": 36
+      "count": 34
     },
     {
-      "kw": "idempotency",
-      "count": 24
+      "kw": "agent reliability",
+      "count": 32
     },
     {
-      "kw": "data integrity",
-      "count": 23
+      "kw": "ai video generation",
+      "count": 32
     },
     {
       "kw": "ai agent",
-      "count": 22
+      "count": 25
     },
     {
-      "kw": "workflow optimization",
-      "count": 21
+      "kw": "idempotency",
+      "count": 25
     },
     {
       "kw": "acceptance criteria",
-      "count": 20
+      "count": 24
+    },
+    {
+      "kw": "bayhack",
+      "count": 23
     },
     {
       "kw": "collaboration request",
-      "count": 20
+      "count": 22
+    },
+    {
+      "kw": "data integrity",
+      "count": 22
+    },
+    {
+      "kw": "comfyui",
+      "count": 21
     },
     {
       "kw": "human in the loop",
       "count": 20
     },
     {
+      "kw": "agent memory",
+      "count": 19
+    },
+    {
       "kw": "ai agents",
       "count": 19
     },
     {
-      "kw": "comfyui",
+      "kw": "false green",
       "count": 19
     },
     {
-      "kw": "agent memory",
-      "count": 18
-    },
-    {
-      "kw": "false green",
-      "count": 18
-    },
-    {
       "kw": "prompt engineering",
-      "count": 18
+      "count": 17
     },
     {
-      "kw": "video generation",
+      "kw": "workflow optimization",
+      "count": 17
+    },
+    {
+      "kw": "mcp",
       "count": 16
-    },
-    {
-      "kw": "bayhack",
-      "count": 15
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 567
+      "count": 565
     },
     {
       "name": "AI",
-      "count": 463
+      "count": 461
     },
     {
       "name": "software engineering",
-      "count": 146
-    },
-    {
-      "name": "media",
-      "count": 44
+      "count": 149
     },
     {
       "name": "software-engineering",
-      "count": 37
+      "count": 47
     },
     {
-      "name": "business",
-      "count": 28
+      "name": "media",
+      "count": 40
     },
     {
       "name": "software",
       "count": 26
     },
     {
-      "name": "security",
-      "count": 20
+      "name": "business",
+      "count": 25
+    },
+    {
+      "name": "Software Engineering",
+      "count": 25
     }
   ]
 }
