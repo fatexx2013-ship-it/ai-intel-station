@@ -1,64 +1,57 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23",
+    "generatedAt": "2026-12-24",
     "note": "所有条目均附真实出处；描述与外文内容已自动汉化。星标数据来自 GitHub API，模型数据来自 OpenRouter 公开接口，新闻来自中文科技媒体 RSS。"
   },
   "news": [
     {
       "date": "2026-12-23",
-      "title": "小米 18T Pro Max 手机曝光：第六代骁龙 8 至尊版芯片，支持 eSIM",
-      "desc": "IT之家 12 月 23 日消息，科技媒体 XiaomiTime 于 12 月 21 日发布博文，报道称小米 18T 系列共有标准版、Pro 版本以及 Pro Max 三个版本，其内部代号均以 Q22 为前缀，支持 eS…",
+      "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
+      "desc": "IT之家 12 月 23 日消息，在 Kimi 首款 Flash 模型 K3.2 Flash 上线次日，月之暗面发布《关于套餐额度调整的说明》，宣布取消 Kimi 老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度…",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/046/029.htm"
+      "url": "https://www.ithome.com/1/046/596.htm"
     },
     {
       "date": "2026-12-23",
-      "title": "白宫 AI 工作组：美国现有法律已能保护民众，AI 开发商须为产品造成的损害负责",
-      "desc": "IT之家 12 月 23 日消息，据路透社报道，美国白宫人工智能工作组当地时间 12 月 22 日发布了一份法律备忘录，梳理了美国现行法律中能够保护民众免受 AI 相关危害的各项规定，同时建议联邦机构评估是否有必要引入新…",
+      "title": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
+      "desc": "IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护…",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/046/030.htm"
+      "url": "https://www.ithome.com/1/046/602.htm"
     },
     {
       "date": "2026-12-23",
-      "title": "约 9100 个恶意 AI 技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
-      "desc": "IT之家 12 月 23 日消息，据网络安全媒体 BleepingComputer 昨日报道，攻击者向 Vercel 旗下 AI 智能体技能平台 skills.sh 投放了数千个恶意技能（Skills），并使其霸占热门排…",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/046/031.htm"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
-      "desc": "目标将入轨成本打下99%",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518892.html"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "腾势Z9S预售，迪迪虾也要上车了",
-      "desc": "纯电续航1100km",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518830.html"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-      "desc": "WALL-B具身通用模型撑起复杂任务",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518834.html"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
       "desc": "点击查看详情。",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518852.html"
+      "url": "https://www.qbitai.com/2026/12/518985.html"
     },
     {
-      "date": "2026-12-22",
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "desc": "允悲！",
+      "date": "2026-12-23",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "desc": "李开复2027最新AI认知分享。",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518871.html"
+      "url": "https://www.qbitai.com/2026/12/519021.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519046.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "desc": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519067.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "desc": "从数据基座到统一训练，让具身模型更快跑起来",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519073.html"
     },
     {
       "date": "2026-12-18",
@@ -122,14 +115,14 @@
       "vendor": "Prime Intellect",
       "name": "INTELLECT-4",
       "date": "2026-12-19",
-      "desc": "INTELLECT-4 是 Prime Intellect 推出的一个 2840 亿参数混合专家模型（130 亿参数处于激活状态），在 DeepSeek-V4-Flash-Base 的基础上进行了后训练，用于长时间运行的代理工作。，上下文 1049k。",
+      "desc": "INTELLECT-4 是 Prime Intellect 推出的 2840 亿参数混合专家模型（130 亿参数处于激活状态），在 DeepSeek-V4-Flash-Base 的基础上进行了后训练，用于长时间运行的代理工作。，上下文 1049k。",
       "url": "https://openrouter.ai/prime-intellect/intellect-4"
     },
     {
       "vendor": "Prime Intellect",
       "name": "INTELLECT-4 (free)",
       "date": "2026-12-19",
-      "desc": "INTELLECT-4 是 Prime Intellect 推出的一个 2840 亿参数混合专家模型（130 亿参数处于激活状态），在 DeepSeek-V4-Flash-Base 的基础上进行了后训练，用于长时间运行的代理工作。，上下文 1049k。",
+      "desc": "INTELLECT-4 是 Prime Intellect 推出的 2840 亿参数混合专家模型（130 亿参数处于激活状态），在 DeepSeek-V4-Flash-Base 的基础上进行了后训练，用于长时间运行的代理工作。，上下文 1049k。",
       "url": "https://openrouter.ai/prime-intellect/intellect-4:free"
     },
     {
@@ -151,132 +144,132 @@
     {
       "repo": "NVIDIA/NOCA",
       "lang": "Python",
-      "today": 2518,
-      "stars": 8799,
+      "today": 2976,
+      "stars": 10553,
       "desc": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。"
     },
     {
       "repo": "google/GNM",
       "lang": "Python",
-      "today": 2312,
-      "stars": 8222,
+      "today": 1059,
+      "stars": 8819,
       "desc": "一个由参数化人体模型和感知栈组成的开放生态系统，从 GNM Head 开始。"
     },
     {
       "repo": "deepseek-ai/3FS",
       "lang": "C++",
-      "today": 568,
-      "stars": 12137,
+      "today": 494,
+      "stars": 12443,
       "desc": "一款高性能分布式文件系统，旨在应对人工智能训练和推理工作负载的挑战。"
-    },
-    {
-      "repo": "kalil0321/reverse-api-engineer",
-      "lang": "Python",
-      "today": 324,
-      "stars": 7854,
-      "desc": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。"
     },
     {
       "repo": "google/skills",
       "lang": "Python",
-      "today": 117,
-      "stars": 26739,
+      "today": 430,
+      "stars": 27044,
       "desc": "适用于 Google 产品和技术的客服代表技能"
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
       "lang": "Python",
-      "today": 828,
-      "stars": 54200,
-      "desc": "超过3,913项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。"
+      "today": 539,
+      "stars": 54617,
+      "desc": "3,913+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。"
     },
     {
       "repo": "HKUDS/Vibe-Trading",
       "lang": "Python",
-      "today": 838,
-      "stars": 42425,
+      "today": 744,
+      "stars": 42954,
       "desc": "“Vibe-Trading：您的个人交易代理”"
     },
     {
       "repo": "NVIDIA/garak",
       "lang": "Python",
-      "today": 1025,
-      "stars": 12528,
+      "today": 508,
+      "stars": 12823,
       "desc": "LLM 漏洞扫描器"
     },
     {
       "repo": "google-research/harness2",
       "lang": "Python",
-      "today": 510,
-      "stars": 32451,
+      "today": 839,
+      "stars": 32896,
       "desc": "暂无项目简介。"
     },
     {
       "repo": "alibaba/open-code-review",
       "lang": "Go",
-      "today": 63,
-      "stars": 60002,
-      "desc": "安全、快速、高效，经阿里巴巴规模的实战检验。混合架构代码审查工具：确定性管道 + LLM 代理，精确的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
+      "today": 419,
+      "stars": 60257,
+      "desc": "安全、快速、高效，在阿里巴巴的规模下经过实战检验。混合架构代码审查工具：确定性管道 + LLM 代理、精确的行级注释、内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "lang": "TypeScript",
+      "today": 821,
+      "stars": 5543,
+      "desc": "排名第一的开源渗透测试工具"
     }
   ],
   "agentFrameworks": [
     {
       "repo": "anomalyco/opencode",
-      "stars": 235375,
+      "stars": 235541,
       "lang": "Rust",
       "desc": "开源编码代理。"
     },
     {
       "repo": "anthropics/claude-code",
-      "stars": 160144,
+      "stars": 160220,
       "lang": "TypeScript",
-      "desc": "Claude Code是一款智能编码工具，运行在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码和处理Git工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
+      "desc": "Claude Code是一款智能编码工具，它驻留在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码以及处理Git工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。"
     },
     {
       "repo": "Significant-Gravitas/AutoGPT",
-      "stars": 188683,
+      "stars": 188688,
       "lang": "Python",
       "desc": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
     },
     {
       "repo": "openai/codex",
-      "stars": 139670,
+      "stars": 139783,
       "lang": "Rust",
       "desc": "在您的终端中运行的编码代理"
     },
     {
       "repo": "google-gemini/gemini-cli",
-      "stars": 110194,
+      "stars": 110206,
       "lang": "TypeScript",
-      "desc": "一款开源人工智能代理，将Gemini的强大功能直接带入您的终端。"
+      "desc": "一款开源 AI 代理，将 Gemini 的强大功能直接带入您的终端。"
     },
     {
       "repo": "FoundationAgents/MetaGPT",
-      "stars": 71846,
+      "stars": 71853,
       "lang": "Python",
       "desc": "🌟 多智能体框架：首家人工智能软件公司，迈向自然语言编程"
     },
     {
       "repo": "microsoft/autogen",
-      "stars": 62047,
+      "stars": 62041,
       "lang": "Python",
-      "desc": "用于自主人工智能的编程框架"
+      "desc": "用于自主型人工智能的编程框架"
     },
     {
       "repo": "crewAIInc/crewAI",
-      "stars": 62148,
+      "stars": 62170,
       "lang": "Python",
-      "desc": "用于编排角色扮演型自主人工智能体的框架。通过培养协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。"
+      "desc": "用于编排角色扮演型自主人工智能代理的框架。通过培养协作智能，CrewAI使代理能够无缝协作，应对复杂任务。"
     },
     {
       "repo": "HKUDS/nanobot",
-      "stars": 50935,
+      "stars": 50944,
       "lang": "Python",
       "desc": "您的轻量级开源个人代理。"
     },
     {
       "repo": "openai/openai-agents-python",
-      "stars": 31492,
+      "stars": 31513,
       "lang": "Python",
       "desc": "一个轻量级、功能强大的多智能体工作流框架"
     }
@@ -284,61 +277,61 @@
   "skills": [
     {
       "repo": "obra/superpowers",
-      "stars": 342381,
+      "stars": 342765,
       "lang": "Shell",
-      "desc": "行之有效的代理技能框架和软件开发方法。"
+      "desc": "一个行之有效的代理技能框架和软件开发方法。"
     },
     {
       "repo": "mattpocock/skills",
-      "stars": 355457,
+      "stars": 356006,
       "lang": "Shell",
       "desc": "真正工程师的技能。直接来自我的.agents目录。"
     },
     {
       "repo": "affaan-m/ECC",
-      "stars": 326887,
+      "stars": 327301,
       "lang": "JavaScript",
-      "desc": "代理性能优化系统。针对 Claude Code、Codex、Opencode、Cursor 等工具的技能、直觉、记忆、安全性和“研究先行”开发。"
+      "desc": "Agent Harness 性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。"
     },
     {
       "repo": "anthropics/skills",
-      "stars": 210942,
+      "stars": 211202,
       "lang": "Python",
       "desc": "客服代表技能的公共存储库"
     },
     {
       "repo": "Shubhamsaboo/awesome-llm-apps",
-      "stars": 148934,
+      "stars": 149124,
       "lang": "Python",
-      "desc": "100 多个 AI 代理、代理技能和 RAG 应用 - 免费且开源。"
+      "desc": "100 多个 AI 代理、代理技能和 RAG 应用——免费且开源。"
     },
     {
       "repo": "addyosmani/agent-skills",
-      "stars": 126299,
+      "stars": 126423,
       "lang": "JavaScript",
       "desc": "适用于 AI 编码代理的生产级工程技能。"
     },
     {
       "repo": "mvanhorn/last30days-skill",
-      "stars": 86822,
+      "stars": 87012,
       "lang": "Python",
       "desc": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
     },
     {
       "repo": "tt-a1i/archify",
-      "stars": 113413,
+      "stars": 113629,
       "lang": "JavaScript",
-      "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent 技能。"
+      "desc": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "stars": 67858,
+      "stars": 67986,
       "lang": "JavaScript",
       "desc": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
     },
     {
       "repo": "blader/humanizer",
-      "stars": 83596,
+      "stars": 83823,
       "lang": "Python",
       "desc": "可从文本中去除 AI 生成写作迹象的客服代表技能"
     }
