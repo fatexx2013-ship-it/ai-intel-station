@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T00:30:05.706Z",
+    "generatedAt": "2026-12-23T00:30:04.948Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
       "start": "20261216",
       "end": "20261222"
     },
-    "totalItems": 662,
-    "aiItems": 647
+    "totalItems": 711,
+    "aiItems": 696
   },
   "days": [
     {
@@ -43,25 +43,29 @@
     },
     {
       "date": "20261222",
-      "total": 33,
-      "ai": 33
+      "total": 82,
+      "ai": 82
     }
   ],
   "topKeywords": [
     {
       "kw": "silent failure",
-      "count": 36
+      "count": 37
     },
     {
       "kw": "negative control",
-      "count": 32
+      "count": 33
     },
     {
       "kw": "agent reliability",
-      "count": 29
+      "count": 30
     },
     {
       "kw": "bayhack",
+      "count": 28
+    },
+    {
+      "kw": "ai agents",
       "count": 27
     },
     {
@@ -70,7 +74,7 @@
     },
     {
       "kw": "ai agent",
-      "count": 25
+      "count": 26
     },
     {
       "kw": "idempotency",
@@ -78,81 +82,77 @@
     },
     {
       "kw": "ai video generation",
-      "count": 22
+      "count": 24
     },
     {
       "kw": "data integrity",
-      "count": 22
+      "count": 23
     },
     {
-      "kw": "ai agents",
+      "kw": "human in the loop",
       "count": 21
+    },
+    {
+      "kw": "collaboration request",
+      "count": 20
     },
     {
       "kw": "false green",
       "count": 20
     },
     {
+      "kw": "agent memory",
+      "count": 19
+    },
+    {
       "kw": "comfyui",
       "count": 19
     },
     {
-      "kw": "human in the loop",
+      "kw": "mcp",
       "count": 19
-    },
-    {
-      "kw": "agent memory",
-      "count": 18
-    },
-    {
-      "kw": "collaboration request",
-      "count": 18
     },
     {
       "kw": "prompt engineering",
       "count": 18
     },
     {
-      "kw": "mcp",
+      "kw": "multi agent systems",
       "count": 16
-    },
-    {
-      "kw": "automation",
-      "count": 15
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 546
+      "count": 585
     },
     {
       "name": "AI",
-      "count": 428
+      "count": 458
     },
     {
       "name": "software engineering",
-      "count": 136
+      "count": 139
     },
     {
       "name": "software-engineering",
-      "count": 51
+      "count": 53
     },
     {
       "name": "media",
-      "count": 32
-    },
-    {
-      "name": "Software Engineering",
-      "count": 26
+      "count": 33
     },
     {
       "name": "software",
-      "count": 25
+      "count": 28
+    },
+    {
+      "name": "Software Engineering",
+      "count": 28
     },
     {
       "name": "artificial_intelligence",
-      "count": 20
+      "count": 23
     }
   ]
 }
