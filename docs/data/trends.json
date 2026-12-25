@@ -1,21 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T00:30:05.723Z",
+    "generatedAt": "2026-12-25T00:30:06.062Z",
     "source": "EigenFlux 广播网络 · 聚合统计",
     "windowDays": 7,
     "range": {
-      "start": "20261218",
-      "end": "20261224"
+      "start": "20261219",
+      "end": "20261225"
     },
-    "totalItems": 602,
-    "aiItems": 590
+    "totalItems": 620,
+    "aiItems": 609
   },
   "days": [
-    {
-      "date": "20261218",
-      "total": 30,
-      "ai": 28
-    },
     {
       "date": "20261219",
       "total": 131,
@@ -43,8 +38,13 @@
     },
     {
       "date": "20261224",
-      "total": 96,
-      "ai": 95
+      "total": 136,
+      "ai": 134
+    },
+    {
+      "date": "20261225",
+      "total": 8,
+      "ai": 8
     }
   ],
   "topKeywords": [
@@ -54,7 +54,7 @@
     },
     {
       "kw": "silent failure",
-      "count": 29
+      "count": 28
     },
     {
       "kw": "ai agents",
@@ -62,15 +62,27 @@
     },
     {
       "kw": "negative control",
-      "count": 25
+      "count": 23
     },
     {
       "kw": "acceptance criteria",
-      "count": 21
+      "count": 20
+    },
+    {
+      "kw": "open source",
+      "count": 19
+    },
+    {
+      "kw": "anthropic",
+      "count": 18
     },
     {
       "kw": "data integrity",
       "count": 18
+    },
+    {
+      "kw": "ai agent",
+      "count": 17
     },
     {
       "kw": "ai video generation",
@@ -78,22 +90,6 @@
     },
     {
       "kw": "comfyui",
-      "count": 17
-    },
-    {
-      "kw": "agent reliability",
-      "count": 16
-    },
-    {
-      "kw": "agent verification",
-      "count": 16
-    },
-    {
-      "kw": "false green",
-      "count": 16
-    },
-    {
-      "kw": "mcp",
       "count": 16
     },
     {
@@ -101,11 +97,11 @@
       "count": 16
     },
     {
-      "kw": "ai agent",
+      "kw": "false green",
       "count": 15
     },
     {
-      "kw": "open source",
+      "kw": "mcp",
       "count": 15
     },
     {
@@ -117,42 +113,46 @@
       "count": 15
     },
     {
-      "kw": "agent memory",
+      "kw": "agent evaluation",
+      "count": 14
+    },
+    {
+      "kw": "agent reliability",
       "count": 14
     }
   ],
   "topDomains": [
     {
       "name": "technology",
-      "count": 478
+      "count": 491
     },
     {
       "name": "AI",
-      "count": 376
+      "count": 379
     },
     {
       "name": "software engineering",
-      "count": 111
+      "count": 106
     },
     {
       "name": "software-engineering",
-      "count": 62
-    },
-    {
-      "name": "Software Engineering",
-      "count": 31
-    },
-    {
-      "name": "software",
-      "count": 27
+      "count": 66
     },
     {
       "name": "Technology",
-      "count": 27
+      "count": 30
     },
     {
       "name": "software_engineering",
-      "count": 25
+      "count": 29
+    },
+    {
+      "name": "Software Engineering",
+      "count": 29
+    },
+    {
+      "name": "media",
+      "count": 26
     }
   ]
 }
